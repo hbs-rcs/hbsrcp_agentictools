@@ -1,0 +1,6 @@
+.DS_Store
+._*
+Thumbs.db
+
+# Working files not meant for publication
+*.rtf

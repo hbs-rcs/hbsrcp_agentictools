@@ -1,0 +1,92 @@
+# Agentic AI Tools on the HBS Research Computing Platform
+
+Guides for using [Claude Code](https://code.claude.com/docs/en/overview), Anthropic's
+command-line AI coding assistant, on the **HBS Research Computing Platform (RCP)**.
+
+Maintained by [HBS Research Computing Services](mailto:research@hbs.edu). These guides are
+written for HBS researchers, RAs, and faculty who already have an RCP project space and want
+to use Claude Code against the data and code that live there.
+
+---
+
+## Why run Claude Code on RCP?
+
+Claude Code runs **entirely within your RCP project space**. That matters for three reasons:
+
+- **Containment.** If Claude Code does something unintended — overwrites a file, runs a bad
+  script — the damage is limited to that session's environment, not your laptop or your
+  personal filesystem.
+- **Data locality.** Your data never has to leave RCP to be worked on. Claude Code reads and
+  writes inside the project space, which reduces the risk of data reaching unintended
+  destinations.
+- **Scale.** Your session sits next to `/studies` storage and can reach the PCS cluster, so
+  Claude Code can work against real project-sized data instead of a local copy.
+
+---
+
+## AI use policy
+
+Use of AI tools at Harvard is subject to the University's
+[Generative AI Guidelines](https://www.huit.harvard.edu/ai/guidelines) and the
+[Harvard data risk classification levels](https://privsec.harvard.edu/classify-risk).
+
+**Most notably: do not put unpublished research data or other confidential material into a
+personal, non-Harvard AI account.** If you are using a personal Claude subscription rather
+than an HBS enterprise account, treat the session as a third-party service and keep
+restricted data out of it.
+
+> **TODO — HBS-specific policy.** Add the HBS policy link and any HBS-specific language here
+> before publishing:
+> - HBS AI use policy: `<URL>`
+> - HBS data classification / DUA guidance: `<URL>`
+> - Which Harvard data levels are approved for the HBS Claude enterprise account: `<level>`
+> - Named contact for data-use questions: `<name / email>`
+
+See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
+
+---
+
+## Contents
+
+| Guide | What it covers |
+|---|---|
+| **[Setup — start here](claude_code_setup.md)** | Prerequisites, choosing a launcher, accounts and authentication |
+| [Claude Code launcher (Terminal)](claude_code_terminal.md) | The dedicated Claude Code launcher, run from a Terminal window |
+| [Claude Code in VS Code](claude_code_vscode.md) | The VS Code launcher plus the Claude Code extension |
+| [Scheduling PCS jobs over SSH](claude_code_pcs.md) | Connecting a Claude Code session to a PCS head node |
+| [Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md) | Getting good results; context management; reproducibility |
+| [Cost, billing, and data handling](cost_and_data.md) | Token billing vs. compute billing; responsible use |
+
+---
+
+## Two ways to run Claude Code on RCP
+
+RCP offers two launchers that can run Claude Code. They are not equivalent — pick based on
+how you like to work:
+
+| | **Claude Code launcher** | **VS Code launcher** |
+|---|---|---|
+| Interface | Linux desktop → Terminal → `claude` | VS Code (`code-server`) with the Claude Code extension |
+| Best for | Terminal-native work, long agentic runs | Editing files side by side with Claude, reviewing diffs |
+| Setup | Project owner enables the launcher | Install the extension yourself, once per session type |
+| First launch | ~10 minutes to provision | Standard launcher startup |
+
+Both bill Claude usage to your Claude account and compute to your RCP project. See
+[the setup guide](claude_code_setup.md) for how to choose.
+
+---
+
+## Getting help
+
+Questions about Claude Code or the RCP? The HBS Research Computing team can help.
+
+📧 **[research@hbs.edu](mailto:research@hbs.edu)**
+
+For Claude Code itself, see Anthropic's [documentation](https://code.claude.com/docs/en/overview).
+
+---
+
+## Contributing
+
+These guides live in the open so they can be corrected quickly. If a screenshot is stale, a
+step has changed, or you found a pattern worth sharing, open an issue or a pull request.

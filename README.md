@@ -16,9 +16,10 @@ Claude Code runs **entirely within your RCP project space**. That matters for th
 - **Containment.** If Claude Code does something unintended — overwrites a file, runs a bad
   script — the damage is limited to that session's environment, not your laptop or your
   personal filesystem.
-- **Data locality.** Your data never has to leave RCP to be worked on. Claude Code reads and
-  writes inside the project space, which reduces the risk of data reaching unintended
-  destinations.
+- **Scoped access.** Claude Code reads and writes inside the project space and nowhere else,
+  which reduces the risk of data reaching unintended destinations. Note that this scopes
+  which *files* Claude can touch — whatever it reads is still sent to Anthropic to generate a
+  response. See [what this does and doesn't protect](cost_and_data.md#what-runs-in-your-project-space-does-and-doesnt-protect).
 - **Scale.** Your session sits next to `/studies` storage and can reach the PCS cluster, so
   Claude Code can work against real project-sized data instead of a local copy.
 

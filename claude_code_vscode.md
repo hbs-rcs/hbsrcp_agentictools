@@ -149,6 +149,16 @@ A few things worth noticing in that panel:
 
 ---
 
+## What Claude can reach
+
+Claude Code works from the folder that is open in VS Code. That folder, and everything below
+it, is what Claude can read and change — anything outside it is out of reach.
+
+To point Claude somewhere else, use **File → Open Folder** and choose the directory you want
+to work in. The Claude panel picks up the new folder along with the rest of the editor.
+
+---
+
 ## Where to go next
 
 - **[Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md)** — getting good results efficiently

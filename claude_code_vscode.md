@@ -15,6 +15,8 @@ before-and-after you accept or reject.
 
 ## Step 1 — Launch a VS Code session
 
+> **⚠️ Important:** Please ensure that the project owner has enabled the VSCode launcher.
+
 Inside RCP, go to the **Workbench** tab and find **VSCode** among the available software
 options.
 

@@ -15,7 +15,8 @@ before-and-after you accept or reject.
 
 ## Step 1 — Launch a VS Code session
 
-> **⚠️ Important:** Please ensure that the project owner has enabled the VSCode launcher.
+> **⚠️ Important:** Please ensure that the project owner has
+> [enabled the VS Code launcher](claude_code_setup.md#2-your-project-owner-must-enable-the-launcher).
 
 Inside RCP, go to the **Workbench** tab and find **VSCode** among the available software
 options.

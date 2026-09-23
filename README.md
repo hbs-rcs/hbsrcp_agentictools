@@ -66,7 +66,7 @@ how you like to work:
 |---|---|---|
 | Interface | Linux desktop → Terminal → `claude` | VS Code (`code-server`) with the Claude Code extension |
 | Best for | Terminal-native work, long agentic runs | Editing files side by side with Claude, reviewing diffs |
-| Setup | Project owner enables the launcher | Install the extension yourself, once per session type |
+| Setup | Project owner enables the launcher | Project owner enables the launcher, then you install the extension yourself |
 | First launch | ~10 minutes to provision | Standard launcher startup |
 
 Both bill Claude usage to your Claude account and compute to your RCP project. See

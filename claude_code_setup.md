@@ -42,7 +42,7 @@ Claude Code authenticates against your own Claude account. RCP does not supply o
 | Account type | How you log in | Data handling |
 |---|---|---|
 | **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | Covered by HBS's agreement with Anthropic |
-| **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | A third-party service — keep restricted data out |
+| **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | Not covered by HBS's agreement — keep restricted data out |
 | **Anthropic Console (API key)** | `Anthropic Console` | Pay-as-you-go API billing |
 
 > **⚠️ Claude usage is billed to *your* Claude account, not to your RCP project.** RCP bills

@@ -25,7 +25,6 @@ Your project's storage lives at:
 > Services** before it appears in the Workbench.
 
 If you open the Workbench and do not see the launcher you expect, this is almost always why.
-Ask your project owner, or email [research@hbs.edu](mailto:research@hbs.edu).
 
 > **⏱️ First launch is slow.** The *first* time anyone in the project launches a Claude Code
 > session, it takes about **10 minutes** to provision. Subsequent launches are fast. Start it

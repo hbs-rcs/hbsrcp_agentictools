@@ -105,7 +105,6 @@ From this session you can:
 - Read, write, and edit files in your project space
 - Run and debug code
 - Ask questions about your project
-- [Schedule jobs on a PCS cluster over SSH](claude_code_pcs.md)
 
 ---
 
@@ -128,7 +127,6 @@ under version control.
 
 - **[Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md)** — how to get good results without
   burning tokens
-- **[Scheduling PCS jobs over SSH](claude_code_pcs.md)** — driving the cluster from Claude Code
 - **[Cost, billing, and data handling](cost_and_data.md)** — the two-meter problem, in detail
 
 ---

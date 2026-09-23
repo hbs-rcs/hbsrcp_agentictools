@@ -54,7 +54,6 @@ See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 | **[Setup — start here](claude_code_setup.md)** | Prerequisites, choosing a launcher, accounts and authentication |
 | [Claude Code launcher (Terminal)](claude_code_terminal.md) | The dedicated Claude Code launcher, run from a Terminal window |
 | [Claude Code in VS Code](claude_code_vscode.md) | The VS Code launcher plus the Claude Code extension |
-| [Scheduling PCS jobs over SSH](claude_code_pcs.md) | Connecting a Claude Code session to a PCS head node |
 | [Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md) | Getting good results; context management; reproducibility |
 | [Cost, billing, and data handling](cost_and_data.md) | Token billing vs. compute billing; responsible use |
 

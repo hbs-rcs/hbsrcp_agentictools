@@ -95,14 +95,8 @@ Use of AI tools at Harvard is governed by the
 
 The rule people most often get wrong: **unpublished research data is not Level 1.** It
 generally falls at Level 2 or above, and Level 2+ data is not to be shared with personal,
-non-Harvard AI tools.
-
-> **TODO — HBS-specific policy.** Fill in before publishing:
-> - HBS AI use policy: `<URL>`
-> - Highest Harvard data level approved for the HBS Claude enterprise account: `<level>`
-> - Handling of data under a DUA or IRB protocol — does the protocol permit AI tool use? `<guidance>`
-> - Contact for data-use questions: `<name / email>`
-> - Whether personal Claude accounts may be used with any project data: `<yes/no>`
+non-Harvard AI tools. Harvard-provided AI tools, including the HBS Claude enterprise account,
+are vetted up to Level 3.
 
 ### What "runs in your project space" does and doesn't protect
 

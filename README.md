@@ -37,12 +37,9 @@ personal, non-Harvard AI account.** Whichever account you use, what Claude reads
 Anthropic. The difference is the agreement: under Harvard's, Anthropic may not train on your
 data. A personal subscription carries no such protection, so keep restricted data out of it.
 
-> **TODO — HBS-specific policy.** Add the HBS policy link and any HBS-specific language here
-> before publishing:
-> - HBS AI use policy: `<URL>`
-> - HBS data classification / DUA guidance: `<URL>`
-> - Which Harvard data levels are approved for the HBS Claude enterprise account: `<level>`
-> - Named contact for data-use questions: `<name / email>`
+**Harvard-provided AI tools are vetted for data up to Level 3.** That includes Claude,
+OpenAI, and others accessed through a Harvard account — use them rather than a personal
+account whenever your data classification is uncertain.
 
 See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 

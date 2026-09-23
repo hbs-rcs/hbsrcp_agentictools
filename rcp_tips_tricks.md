@@ -129,7 +129,6 @@ Claude Code can change many files across a project in a single turn. Git is what
 safe rather than terrifying.
 
 ```bash
-cd /studies/<yourprojectspacename>
 git init
 git add .
 git commit -m "state before agentic work"
@@ -262,9 +261,9 @@ general-purpose configuration unless your analysis specifically requires GPU com
 **Interactive sessions are not the cluster.** If a job is long or parallel, it belongs on
 PCS. Say so in your `CLAUDE.md`, or Claude will run it in your interactive session.
 
-**Launch from your project directory.** `cd /studies/<yourprojectspacename>` before running
-`claude`, or open that folder in VS Code. The working directory is what scopes Claude's
-access — both what it can help with and what it can break.
+**The working directory scopes Claude's access.** Claude Code works from the directory you
+launch it in, or the folder you open in VS Code. That choice sets both what it can help with
+and what it can break.
 
 ---
 

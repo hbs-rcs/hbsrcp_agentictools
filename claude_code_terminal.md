@@ -76,14 +76,9 @@ Claude Code runs inside a Linux desktop environment. To open a Terminal:
 
 ## Step 4 — Launch Claude Code
 
-**Navigate to your project space first.** Claude Code takes the directory you launch it from
-as its working directory, and that scopes what it can see and change:
-
-```bash
-cd /studies/<yourprojectspacename>
-```
-
-Then start Claude Code:
+Claude Code takes the directory you launch it from as its working directory, and that scopes
+what it can see and change. Once you are in the directory you want to work in, start Claude
+Code:
 
 ```bash
 claude

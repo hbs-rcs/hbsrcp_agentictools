@@ -149,20 +149,6 @@ A few things worth noticing in that panel:
 
 ---
 
-## Opening your project space
-
-By default the VS Code workspace may be empty. To work against your project data, use
-**File → Open Folder** and open:
-
-```
-/studies/<yourprojectspacename>
-```
-
-Claude Code scopes itself to the open workspace, so opening the right folder is what gives it
-access to your project — and what keeps it out of everything else.
-
----
-
 ## Where to go next
 
 - **[Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md)** — getting good results efficiently

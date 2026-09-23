@@ -71,7 +71,6 @@ One paragraph: the research question, the method, the current stage.
 
 ## Tools
 - Use `renv` for R dependencies, `uv` for Python.
-- Long jobs go to PCS via Slurm, not the interactive session.
 
 ## Rules
 - NEVER modify anything under data/raw/.
@@ -90,7 +89,6 @@ place for things about the *platform* rather than the project:
 
 ```markdown
 - This is the HBS Research Computing Platform. Project storage is under /studies/.
-- Long-running or parallel work goes to the PCS cluster via Slurm, not the local session.
 - Don't install system packages without asking; the environment resets on Terminate.
 ```
 
@@ -257,9 +255,6 @@ nothing. See [Cost, billing, and data handling](cost_and_data.md).
 
 **Don't pay for a GPU you aren't using.** Claude Code doesn't need one. Pick a
 general-purpose configuration unless your analysis specifically requires GPU compute.
-
-**Interactive sessions are not the cluster.** If a job is long or parallel, it belongs on
-PCS. Say so in your `CLAUDE.md`, or Claude will run it in your interactive session.
 
 **The working directory scopes Claude's access.** Claude Code works from the directory you
 launch it in, or the folder you open in VS Code. That choice sets both what it can help with

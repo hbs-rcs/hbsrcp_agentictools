@@ -20,8 +20,9 @@ Claude Code runs **entirely within your RCP project space**. That matters for th
   which reduces the risk of data reaching unintended destinations. Note that this scopes
   which *files* Claude can touch — whatever it reads is still sent to Anthropic to generate a
   response. See [what this does and doesn't protect](cost_and_data.md#what-runs-in-your-project-space-does-and-doesnt-protect).
-- **Scale.** Your session sits next to `/studies` storage and can reach the PCS cluster, so
-  Claude Code can work against real project-sized data instead of a local copy.
+- **Scale.** An RCP session gives you far more memory and CPU than a laptop, and your project
+  space is attached to it — so Claude Code works on your data where it already lives, at full
+  size, rather than on a copy cut down to fit a local machine.
 
 ---
 

@@ -69,7 +69,6 @@ RCP has two launchers that can run Claude Code. Both give you the same underlyin
 - You are comfortable in a terminal.
 - You want the full Claude Code CLI experience, including long agentic runs.
 - You want the leanest environment, with Python preinstalled and nothing else in the way.
-- You plan to SSH out to a PCS cluster to schedule jobs.
 
 → **[Claude Code launcher guide](claude_code_terminal.md)**
 

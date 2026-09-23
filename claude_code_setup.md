@@ -26,9 +26,8 @@ Your project's storage lives at:
 
 If you open the Workbench and do not see the launcher you expect, this is almost always why.
 
-> **⏱️ First launch is slow.** The *first* time anyone in the project launches a Claude Code
-> session, it takes about **10 minutes** to provision. Subsequent launches are fast. Start it
-> before you need it.
+> **⏱️ Provisioning is slow.** Creating a new Claude Code session takes about **10 minutes**
+> to provision. Starting a session you previously **Stopped** is much faster.
 
 ---
 

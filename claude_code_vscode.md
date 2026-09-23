@@ -26,7 +26,7 @@ Select it, give the session a name, and pick a configuration.
 
 ![The Create a session dialog with a session name and the configuration dropdown open](img/vscode-02-create-session.png)
 
-> **💰 The configuration you pick is what you pay RCP per hour.** The dropdown shows the
+> **💰 The configuration you pick sets your hourly RCP cost.** The dropdown shows the
 > hourly rate next to each option — from roughly \$0.09/h for `General-Purpose-t2.large` up
 > to \$4.60/h for a large GPU node. **Claude Code itself does not need a GPU.** Unless your
 > actual analysis requires one, a general-purpose configuration is the right choice.

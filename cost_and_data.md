@@ -12,7 +12,7 @@ When you run Claude Code on RCP, two independent meters are running:
 
 | Meter | What it charges for | Who bills you | Where you see it |
 |---|---|---|---|
-| **RCP compute** | The session's CPU/GPU/storage, per hour | HBS, to your project | **Cost to Date** on the session card |
+| **RCP compute** | The session's CPU/GPU/storage, per hour | HBS, to your project | **Cost to Date** on the session tile |
 | **Claude tokens** | Text Claude reads and writes | Anthropic, to your Claude account | `/cost` in Claude Code; your Claude account |
 
 They are unrelated. A session sitting idle costs RCP compute and zero tokens. A heavy Claude

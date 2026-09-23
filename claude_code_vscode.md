@@ -37,9 +37,9 @@ Select it, give the session a name, and pick a configuration.
 
 Once the session is **Active**, click **Connect**.
 
-![An RCP session card showing status Active, the configuration, Cost to Date, and a Connect button](img/vscode-03-connect.png)
+![An RCP session tile showing status Active, the configuration, Cost to Date, and a Connect button](img/vscode-03-connect.png)
 
-> **💡 Tip:** **Cost to Date** on this card is your RCP compute cost only. Claude token usage
+> **💡 Tip:** **Cost to Date** on this tile is your RCP compute cost only. Claude token usage
 > is billed to your Claude account and does not appear here.
 
 ---

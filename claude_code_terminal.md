@@ -51,9 +51,9 @@ configurations would be helpful for your use case — we are continually upgradi
 
 Once your session has started, click **Connect**.
 
-<img width="630" alt="An RCP session card showing status Active and a Connect button" src="https://github.com/user-attachments/assets/f9b40ac7-f793-459c-bfad-c1af41c0b49d" />
+<img width="630" alt="An RCP session tile showing status Active and a Connect button" src="https://github.com/user-attachments/assets/f9b40ac7-f793-459c-bfad-c1af41c0b49d" />
 
-> **💡 Tip:** Keep an eye on the **Cost to Date** field on the session card. That figure is
+> **💡 Tip:** Keep an eye on the **Cost to Date** field on the session tile. That figure is
 > your **RCP compute** cost. It is *separate* from Claude Code's token usage, which is billed
 > to your Claude account. Two meters, two bills.
 

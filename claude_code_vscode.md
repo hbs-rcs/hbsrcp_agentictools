@@ -1,12 +1,8 @@
 # Claude Code in VS Code
 
-The RCP **VS Code launcher** runs [`code-server`](https://github.com/coder/code-server) — VS
-Code in the browser. You can install the **Claude Code for VS Code** extension into it and
-work with Claude alongside your files, with diffs shown in the editor.
-
-This route has one wrinkle: because VS Code is running on a remote machine with no browser of
-its own, the login flow needs a manual copy-paste step. Steps 4–8 below handle it. It looks
-alarming the first time and is routine after that.
+You can install Claude Code into RCP's **VSCode** launcher as an extension. Claude works in a
+panel beside your files, and each change it proposes appears in the editor as a
+before-and-after you accept or reject.
 
 > Prefer a plain terminal? See the [Claude Code launcher guide](claude_code_terminal.md).
 > New to all of this? Start with [Setup](claude_code_setup.md).

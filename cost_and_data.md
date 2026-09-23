@@ -83,8 +83,8 @@ This determines what you may put into a Claude Code session.
 
 | Account | Data handling |
 |---|---|
-| **HBS Claude enterprise** | Covered by HBS's agreement with Anthropic. Approved data levels per HBS policy. |
-| **Personal Claude Pro / Max** | A personal third-party service. **Do not use with unpublished research or confidential data.** |
+| **HBS Claude enterprise** | Covered by HBS's agreement with Anthropic, which prohibits training on your data. Approved data levels per HBS policy. |
+| **Personal Claude Pro / Max** | Not covered by HBS's agreement with Anthropic. **Do not use with unpublished research or confidential data.** |
 | **Anthropic Console (API key)** | Depends on whose Console account. Check before using with project data. |
 
 ### Harvard policy
@@ -115,6 +115,7 @@ So the containment benefit is real but specific:
 - ✅ Claude can only read and write inside your session's scope.
 - ✅ A bad command damages the session, not your laptop.
 - ✅ Data isn't being copied to a personal machine to work on.
+- ✅ Under the HBS enterprise agreement, Anthropic may not train on what you send.
 - ❌ It does **not** mean data never leaves RCP. What Claude reads, Anthropic receives.
 
 Practical consequence: **be deliberate about what you point Claude at.** Asking it to debug a

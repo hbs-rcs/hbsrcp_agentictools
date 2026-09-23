@@ -33,9 +33,9 @@ Use of AI tools at Harvard is subject to the University's
 [Harvard data risk classification levels](https://privsec.harvard.edu/classify-risk).
 
 **Most notably: do not put unpublished research data or other confidential material into a
-personal, non-Harvard AI account.** If you are using a personal Claude subscription rather
-than an HBS enterprise account, treat the session as a third-party service and keep
-restricted data out of it.
+personal, non-Harvard AI account.** Whichever account you use, what Claude reads is sent to
+Anthropic. The difference is the agreement: under Harvard's, Anthropic may not train on your
+data. A personal subscription carries no such protection, so keep restricted data out of it.
 
 > **TODO — HBS-specific policy.** Add the HBS policy link and any HBS-specific language here
 > before publishing:

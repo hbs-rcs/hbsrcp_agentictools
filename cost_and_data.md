@@ -22,7 +22,8 @@ session on a cheap node costs few RCP dollars and many tokens. **Watch both.**
 
 ## RCP compute costs
 
-You choose the hourly rate when you create the session. The configuration dropdown shows it:
+You choose the hourly rate when you create the session. The configuration dropdown lists
+every option with its rate beside it. A few, to show the range:
 
 | Configuration | Resources | Approx. rate |
 |---|---|---|
@@ -31,15 +32,17 @@ You choose the hourly rate when you create the session. The configuration dropdo
 | Cost-Effective-g4dn.xlarge | 4 vCPU, 16 GB RAM, GPU | ~\$0.53/h |
 | Cost-Effective-g4dn.12xlarge | 48 vCPU, 192 GB RAM, GPU | ~\$3.91/h |
 | High-Performance-g6.12xlarge | 48 vCPU, 192 GB RAM, GPU | ~\$4.60/h |
+| Memory-Optimized-r7i.48xlarge | 192 vCPU, 1536 GiB RAM | ~\$12.70/h |
 
-*Rates shown in the RCP launcher as of this writing — check the dropdown for current pricing.*
+*A partial list, with rates as shown in the RCP launcher at the time of writing. More
+configurations are available — check the dropdown for the full set and current pricing.*
 
-**Claude Code itself does not need a GPU.** It is a text interface to a remote model; the
-computation happens at Anthropic. Pick a GPU configuration only when your *analysis* needs
-one. Running Claude Code on a `g6.12xlarge` costs roughly 50× a general-purpose node for
-identical Claude performance.
+**Claude Code itself needs almost nothing.** It is a text interface to a remote model; the
+computation happens at Anthropic. Size the configuration for your *analysis*, not for Claude.
+A general-purpose node gives identical Claude performance to a `g6.12xlarge` at roughly 1/50th
+the rate, or to an `r7i.48xlarge` at roughly 1/140th.
 
-**A session left running overnight on a GPU node costs more than a month of general-purpose
+**A session left running overnight on a large node costs more than a month of general-purpose
 use.** Stop your sessions.
 
 ---
@@ -123,7 +126,7 @@ question just as well.
 
 - **Stop sessions when you're done.** Don't leave them running indefinitely — compute accrues
   whether or not you are using it.
-- **Right-size the configuration.** No GPU for Claude Code.
+- **Right-size the configuration.** Claude Code does not need a large or GPU node.
 - **Be specific and concise** in your requests. Focused prompts use fewer tokens.
 - **Avoid pasting very large files or datasets** into the conversation. Point Claude to the
   file path instead.

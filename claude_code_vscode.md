@@ -29,8 +29,9 @@ Select it, give the session a name, and pick a configuration.
 
 > **💰 The configuration you pick sets your hourly RCP cost.** The dropdown shows the
 > hourly rate next to each option — from roughly \$0.09/h for `General-Purpose-t2.large` up
-> to \$4.60/h for a large GPU node. **Claude Code itself does not need a GPU.** Unless your
-> actual analysis requires one, a general-purpose configuration is the right choice.
+> to about \$12.70/h for `r7i.48xlarge`. **Claude Code itself does not need a large or GPU
+> node.** Unless your actual analysis requires one, a general-purpose configuration is the
+> right choice.
 
 ---
 

@@ -253,8 +253,9 @@ die on a **Terminate**. Anything durable belongs in `/studies/<yourprojectspacen
 your Claude account for tokens. Idle sessions cost RCP money even when Claude is doing
 nothing. See [Cost, billing, and data handling](cost_and_data.md).
 
-**Don't pay for a GPU you aren't using.** Claude Code doesn't need one. Pick a
-general-purpose configuration unless your analysis specifically requires GPU compute.
+**Don't pay for a node you aren't using.** Claude Code needs neither a GPU nor a large
+machine. Pick a general-purpose configuration unless your analysis specifically requires
+more.
 
 **The working directory scopes Claude's access.** Claude Code works from the directory you
 launch it in, or the folder you open in VS Code. That choice sets both what it can help with

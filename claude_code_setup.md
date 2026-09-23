@@ -16,8 +16,6 @@ Your project's storage lives at:
 /studies/<yourprojectspacename>
 ```
 
-This is the directory you will normally want Claude Code to work in.
-
 ---
 
 ## 2. Your project owner must enable the launcher

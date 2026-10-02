@@ -69,7 +69,7 @@ in the left activity bar.
 
 ## Step 4 — Start logging in
 
-Click the Claude icon. The panel opens and asks how you want to log in.
+Click the Claude starburst icon. The panel opens and asks how you want to log in.
 
 ![The Claude Code panel asking how do you want to log in, with Claude.ai Subscription, Anthropic Console, and Bedrock/Foundry/Vertex options](img/vscode-06-login-options.png)
 
@@ -139,15 +139,46 @@ Claude Code is now authenticated. The panel shows the model in use and a prompt 
 
 ![The Claude Code panel in VS Code, docked to the right of the editor, showing the model selector and the Ask Claude to edit prompt box](img/vscode-12-claude-panel.png)
 
-A few things worth noticing in that panel:
+If you'd rather work in a terminal, the panel notes you can switch to the terminal experience
+in Settings, or just run `claude` in VS Code's integrated terminal.
 
-- **Model selector** (bottom left of the prompt box) — shows which model you are talking to.
-  Larger models cost more per token.
-- **Permission mode** (bottom right, e.g. *Manual*) — controls how much Claude can do without
-  asking you first. **Manual** asks before each action. Keep it there until you trust what
-  a given task is doing to your project space.
-- **Terminal fallback** — the panel notes you can switch to the terminal experience in
-  Settings, or just run `claude` in VS Code's integrated terminal.
+### Changing the model
+
+The pill at the bottom left of the prompt box (*Opus 5.5 Medium* in the screenshot above)
+shows the current model and effort level, which is how much work Claude puts into each
+response. Click it to change either one. The **/** button just left of it opens a wider menu
+of commands that includes the same options. Larger models and higher effort both use more
+tokens.
+
+### Choosing a permission mode
+
+The indicator at the bottom right of the prompt box shows the current permission mode
+(*Auto* in the screenshot above). Click it to change how much Claude can do before checking
+with you:
+
+- **Manual:** Claude checks with you before every action. It shows each file edit, command,
+  or web lookup it wants to make, and nothing happens until you have read it and approved it.
+- **Edit automatically:** Claude changes files in your project without asking, but still
+  waits for your approval before it runs code or looks anything up online.
+- **Auto:** Claude works out what it needs from your prompt and gets on with it, editing
+  files, running code and software, and searching the web without pausing for approval. It
+  is not unchecked: a second AI model reviews each action before it runs and blocks risky
+  ones, but that review does not replace your own.
+- **Plan:** Claude can look but not change anything. It reads files and runs read-only
+  commands such as searches to understand your project, then proposes a plan; anything that
+  would change files or run other code still needs your approval. If you accept the plan, you
+  choose whether Claude carries it out in Auto, Edit automatically, or Manual mode.
+
+For the full details of each mode, see Anthropic's
+[permission modes documentation](https://code.claude.com/docs/en/permission-modes).
+
+If you are new to Claude Code, switch to **Manual** or **Plan** before your first task, since
+sessions start in Auto. Move to the more automatic modes once you have seen how it handles
+your project.
+
+> **A mode you won't see.** [Anthropic's documentation](https://code.claude.com/docs/en/permission-modes)
+> describes a *Bypass permissions* mode that turns off every permission check. It is disabled
+> on Harvard's deployment, so it does not appear in the menu.
 
 ---
 

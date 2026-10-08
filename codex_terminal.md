@@ -165,8 +165,6 @@ prompt.
 
 ![The OpenAI Codex start screen with the Ask Codex to do anything prompt and the model shown below it](img/codex-18-start-using.png)
 
-Type **?** at an empty prompt to see the keyboard shortcuts.
-
 From this session you can:
 
 - Read, write, and edit files in your working folder

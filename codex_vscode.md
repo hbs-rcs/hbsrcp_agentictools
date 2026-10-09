@@ -8,8 +8,7 @@ workspace.
 
 > **⚠️ This guide signs in with an OpenAI API key.** Signing in with your HBS ChatGPT
 > account does not work in this launcher (see [Step 4](#step-4-reload-the-window-and-choose-an-api-key)).
-> API usage is billed per use to the OpenAI account and project that own the key, not to a
-> ChatGPT plan. Your RCP compute is billed separately again, by the hour.
+> Your RCP compute is billed by the hour.
 
 ---
 
@@ -42,8 +41,7 @@ The session tile shows **Loading** while the session starts. Once it is **Active
 
 ![An RCP session tile for VSCode, still Loading, with the Connect button not yet available](img/codex-vscode-03-connect.png)
 
-> **💡 Tip:** **Cost to Date** on this tile is your RCP compute cost only. Codex API usage is
-> billed to the OpenAI account that owns your key and does not appear here.
+> **💡 Tip:** **Cost to Date** on this tile is your RCP compute cost only.
 
 ---
 
@@ -116,14 +114,14 @@ Log in if prompted. On the **API keys** page, click **Create new secret key**.
 ![The OpenAI platform API keys page with a Create new secret key button](img/codex-vscode-11-create-secret-key.png)
 
 > **⚠️ Check whose account you are in.** A key created under a personal OpenAI account is
-> not covered by Harvard's agreements, and its usage is billed to you. See the
+> not covered by Harvard's agreements. See the
 > [AI use policy](README.md#ai-use-policy) before using Codex with project data.
 
 Fill in the form:
 
 1. **Owned by:** leave it on **You**.
 2. **Name:** give the key a name you will recognize, such as `rcp-codex`.
-3. **Project:** choose the OpenAI project the usage should be billed to.
+3. **Project:** choose the OpenAI project the key should belong to.
 4. **Expiration:** choose how long the key lasts. A short expiration limits the damage if
    the key leaks. Avoid **Never**.
 
@@ -137,8 +135,8 @@ OpenAI shows the key once. Click **Copy**, then **Done**.
 
 ![The Save your key dialog, with the key blacked out and a Copy button](img/codex-vscode-14-save-key.png)
 
-> **🔒 Treat this key like a password.** Anyone who has it can use your OpenAI account and
-> run up charges on it. Do not paste it into a shared document, a ticket, a chat, or a
+> **🔒 Treat this key like a password.** Anyone who has it can use your OpenAI account. Do
+> not paste it into a shared document, a ticket, a chat, or a
 > screenshot. If it leaks, delete it on the API keys page and create a new one.
 
 ---

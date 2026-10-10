@@ -6,8 +6,6 @@ workspace.
 
 > Prefer a plain terminal? See the [Codex CLI launcher guide](codex_terminal.md).
 
-> **⚠️ Your RCP compute is billed by the hour.**
-
 ---
 
 ## Step 1: Launch a VS Code session

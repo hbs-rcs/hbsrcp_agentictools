@@ -114,7 +114,8 @@ Fill in the form:
 
 1. **Owned by:** leave it on **You**.
 2. **Name:** give the key a name you will recognize.
-3. **Project:** choose the OpenAI project the key should belong to.
+3. **Project:** choose the OpenAI project the key should belong to. If you have no other
+   projects, leave it on **Default project**.
 4. **Expiration:** choose how long the key lasts. A short expiration limits the damage if
    the key leaks. Avoid **Never**.
 

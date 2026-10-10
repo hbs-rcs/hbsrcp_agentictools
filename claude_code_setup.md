@@ -1,13 +1,13 @@
 # Setup — start here
 
 Before you launch anything, three things need to be true. This page covers them, then helps
-you pick which of the two RCP launchers to use.
+you pick a launcher for Claude Code or Codex.
 
 ---
 
 ## 1. You need an RCP project space
 
-Claude Code on RCP runs inside a project. If you do not have one yet, or you are not sure
+Claude Code and Codex on RCP run inside a project. If you do not have one yet, or you are not sure
 which project you belong to, email [research@hbs.edu](mailto:research@hbs.edu).
 
 Your project's storage lives at:
@@ -20,9 +20,9 @@ Your project's storage lives at:
 
 ## 2. Your project owner must enable the launcher
 
-> **⚠️ Important:** Launchers are enabled per project. The **project owner** must enable the
-> Claude Code launcher (and/or the VS Code launcher) under **Project Management → Configure
-> Services** before it appears in the Workbench.
+> **⚠️ Important:** Launchers are enabled per project. The **project owner** must enable each
+> launcher you want to use (**ClaudeCode**, **Codex CLI**, or **VSCode**) under **Project
+> Management → Configure Services** before it appears in the Workbench.
 
 If you open the Workbench and do not see the launcher you expect, this is almost always why.
 
@@ -31,9 +31,12 @@ If you open the Workbench and do not see the launcher you expect, this is almost
 
 ---
 
-## 3. You need a Claude account
+## 3. You need an account for the tool you use
 
-Claude Code authenticates against your own Claude account. RCP does not supply one.
+RCP does not supply an account for either tool. Claude Code signs in with a Claude account,
+and Codex signs in with an OpenAI account.
+
+### Claude Code
 
 | Account type | How you log in | Data handling |
 |---|---|---|
@@ -54,30 +57,49 @@ restricted information** with Claude Code.
 > - Who approves it: `<role / email>`
 > - Whether personal accounts are permitted for project data: `<yes/no + conditions>`
 
+### Codex
+
+| Account type | How you sign in | Data handling |
+|---|---|---|
+| **HBS ChatGPT workspace** | Codex CLI launcher: `Sign in with ChatGPT` → HarvardKey → `hbs-chatgpt-edu` | Covered by Harvard's agreement with OpenAI |
+| **OpenAI API key** | VS Code launcher: `Use API Key` | A key from a personal OpenAI account is not covered by Harvard's agreements |
+
+Signing in with ChatGPT only works in the Codex CLI launcher. The VS Code launcher has no
+browser on the RCP machine to complete that sign-in, so Codex there needs an API key. If you
+want to use the HBS ChatGPT workspace, use the Codex CLI launcher.
+
+If you are not on a Harvard account, **do not share confidential, sensitive, or restricted
+information** with Codex.
+
 ---
 
 ## Which launcher should I use?
 
-RCP has two launchers that can run Claude Code. Both give you the same underlying tool.
+Each tool has its own terminal launcher, and both can also run as an extension in the VS Code
+launcher. Either way, you get the same underlying tool.
 
-### Use the **Claude Code launcher** if…
+### Use a **terminal launcher** if…
 
 - You are comfortable in a terminal.
-- You want the full Claude Code CLI experience, including long agentic runs.
-- You want the leanest environment, with Python preinstalled and nothing else in the way.
+- You want the full command-line experience, including long agentic runs.
+- You want a lean environment with nothing else in the way.
 
 → **[Claude Code launcher guide](claude_code_terminal.md)**
+
+→ **[Codex CLI launcher guide](codex_terminal.md)**
 
 ### Use the **VS Code launcher** if…
 
 - You want to see and edit files next to the conversation.
-- You want to review Claude's diffs in a real editor before accepting them.
+- You want to review the agent's diffs in a real editor before accepting them.
 - You are already using VS Code on RCP for other work.
 
 → **[Claude Code in VS Code guide](claude_code_vscode.md)**
 
-You can run both. They are separate sessions with separate environments, and each bills
-compute separately.
+→ **[Codex in VS Code guide](codex_vscode.md)**
+
+You can run more than one. They are separate sessions with separate environments, and each
+bills compute separately.
 
 ---
 
@@ -90,12 +112,12 @@ This catches everyone once.
 | **Stop** | Session pauses. Installed software, config, and files you created **persist**. |
 | **Terminate** | Session is destroyed. The environment **resets** — installs and customizations are gone. |
 
-Anything you install inside a session (R, extra Python packages, the VS Code extension, SSH
+Anything you install inside a session (R, extra Python packages, VS Code extensions, SSH
 keys) survives a **Stop** but not a **Terminate**. Work you care about belongs in
 `/studies/<yourprojectspacename>`, not in the session's home directory.
 
-> **💡 Tip:** Use Git for anything you would be upset to lose. Claude Code can change many
-> files quickly, and Git is what lets you review and roll back. See
+> **💡 Tip:** Use Git for anything you would be upset to lose. Claude Code and Codex can
+> change many files quickly, and Git is what lets you review and roll back. See
 > [Tips and patterns](rcp_tips_tricks.md#use-git-as-your-undo-button).
 
 ---
@@ -104,5 +126,5 @@ keys) survives a **Stop** but not a **Terminate**. Work you care about belongs i
 
 1. Confirm your project owner has enabled the launcher.
 2. Pick a launcher and follow its guide.
-3. Read [Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md) — it is the difference between
-   Claude Code being useful and being expensive.
+3. Using Claude Code? Read [Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md). It is the
+   difference between Claude Code being useful and being expensive.

@@ -93,9 +93,6 @@ A field appears asking for your OpenAI API key. If you already have one, skip to
 
 ![The Codex panel with an Enter your OpenAI API key field and a Get API Key link](img/codex-vscode-09-get-api-key.png)
 
-> **💡 Note:** The panel says *Cloud chats disabled with API key*. With an API key, Codex
-> works on the files in your session, but OpenAI's cloud tasks are not available.
-
 VS Code asks whether to open `platform.openai.com/api-keys`. Click **Open**. The page opens
 in the browser on your own computer.
 

@@ -121,7 +121,9 @@ Fill in the form:
 
    ![The Create new secret key form with the Create secret key button](img/codex-vscode-13-create-key-set-permissions.png)
 
-OpenAI shows the key once. Click **Copy**, then **Done**.
+OpenAI shows the key once. Click **Copy**, then **Done**. If you want to reuse the key, for
+example after you Terminate a session, save it in a password manager. If you lose it, you can
+create a new one.
 
 ![The Save your key dialog, with the key blacked out and a Copy button](img/codex-vscode-14-save-key.png)
 

@@ -6,9 +6,7 @@ workspace.
 
 > Prefer a plain terminal? See the [Codex CLI launcher guide](codex_terminal.md).
 
-> **⚠️ This guide signs in with an OpenAI API key.** Signing in with your HBS ChatGPT
-> account does not work in this launcher (see [Step 4](#step-4-reload-the-window-and-choose-an-api-key)).
-> Your RCP compute is billed by the hour.
+> **⚠️ Your RCP compute is billed by the hour.**
 
 ---
 

@@ -13,19 +13,20 @@ to use these tools against the data and code that live there.
 
 ---
 
-## Why run Claude Code on RCP?
+## Why run these tools on RCP?
 
-Claude Code runs **entirely within your RCP project space**. That matters for three reasons:
+Claude Code and Codex run **entirely within your RCP project space**. That matters for three
+reasons:
 
-- **Containment.** If Claude Code does something unintended — overwrites a file, runs a bad
-  script — the damage is limited to that session's environment, not your laptop or your
-  personal filesystem.
-- **Scoped access.** Claude Code reads and writes inside the project space and nowhere else,
+- **Containment.** If the agent does something unintended, such as overwriting a file or
+  running a bad script, the damage is limited to that session's environment, not your laptop
+  or your personal filesystem.
+- **Scoped access.** The agent reads and writes inside the project space and nowhere else,
   which reduces the risk of data reaching unintended destinations. Note that this scopes
-  which *files* Claude can touch — whatever it reads is still sent to Anthropic to generate a
-  response. See [what this does and doesn't protect](cost_and_data.md#what-runs-in-your-project-space-does-and-doesnt-protect).
+  which *files* it can touch. Whatever it reads is still sent to Anthropic or OpenAI to
+  generate a response. See [what this does and doesn't protect](cost_and_data.md#what-runs-in-your-project-space-does-and-doesnt-protect).
 - **Scale.** An RCP session gives you far more memory and CPU than a laptop, and your project
-  space is attached to it — so Claude Code works on your data where it already lives, at full
+  space is attached to it, so the agent works on your data where it already lives, at full
   size, rather than on a copy cut down to fit a local machine.
 
 ---

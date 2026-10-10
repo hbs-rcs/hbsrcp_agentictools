@@ -1,11 +1,15 @@
 # Agentic AI Tools on the HBS Research Computing Platform
 
-Guides for using [Claude Code](https://code.claude.com/docs/en/overview), Anthropic's
-command-line AI coding assistant, on the **HBS Research Computing Platform (RCP)**.
+Guides for using AI coding agents on the **HBS Research Computing Platform (RCP)**:
+[Claude Code](https://code.claude.com/docs/en/overview), Anthropic's coding assistant, and
+[Codex](https://openai.com/codex/), OpenAI's coding agent.
 
 Maintained by [HBS Research Computing Services](mailto:research@hbs.edu). These guides are
 written for HBS researchers, RAs, and faculty who already have an RCP project space and want
-to use Claude Code against the data and code that live there.
+to use these tools against the data and code that live there.
+
+> Most of this page is about Claude Code. Using Codex instead? Start with the
+> [Codex CLI launcher guide](codex_terminal.md) or [Codex in VS Code](codex_vscode.md).
 
 ---
 
@@ -52,6 +56,8 @@ See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 | **[Setup — start here](claude_code_setup.md)** | Prerequisites, choosing a launcher, accounts and authentication |
 | [Claude Code launcher (Terminal)](claude_code_terminal.md) | The dedicated Claude Code launcher, run from a Terminal window |
 | [Claude Code in VS Code](claude_code_vscode.md) | The VS Code launcher plus the Claude Code extension |
+| [Codex CLI launcher (Terminal)](codex_terminal.md) | OpenAI's Codex CLI, run from a Terminal and signed in with the HBS ChatGPT workspace |
+| [Codex in VS Code](codex_vscode.md) | The VS Code launcher plus the Codex extension, signed in with an OpenAI API key |
 | [Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md) | Getting good results; context management; reproducibility |
 | [Cost, billing, and data handling](cost_and_data.md) | Token billing vs. compute billing; responsible use |
 

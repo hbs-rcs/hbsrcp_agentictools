@@ -196,6 +196,8 @@ to work in. The Claude panel picks up the new folder along with the rest of the 
 
 - **[Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md)** — getting good results efficiently
 - **[Cost, billing, and data handling](cost_and_data.md)** — the two-meter problem
+- **[Claude Code in VS Code documentation](https://code.claude.com/docs/en/vs-code)**:
+  Anthropic's own guide to using the extension
 
 ---
 

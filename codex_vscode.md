@@ -163,8 +163,8 @@ to work in.
 
 ## Where to go next
 
-- **[Codex CLI documentation](https://learn.chatgpt.com/docs/codex/cli)**: OpenAI's own guide
-  to Codex commands, settings, and permissions
+- **[Codex IDE extension documentation](https://learn.chatgpt.com/docs/codex/ide)**: OpenAI's
+  own guide to using Codex in VS Code
 
 ---
 

@@ -65,30 +65,34 @@ See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 
 ---
 
-## Two ways to run Claude Code on RCP
+## Two ways to run each tool on RCP
 
-RCP offers two launchers that can run Claude Code. They are not equivalent — pick based on
-how you like to work:
+Claude Code and Codex can each run in two ways: in a terminal, using the tool's own launcher,
+or as an extension in the VS Code launcher. They are not equivalent, so pick based on how you
+like to work:
 
-| | **Claude Code launcher** | **VS Code launcher** |
+| | **Terminal launcher** | **VS Code launcher** |
 |---|---|---|
-| Interface | Linux desktop → Terminal → `claude` | VS Code (`code-server`) with the Claude Code extension |
-| Best for | Terminal-native work, long agentic runs | Editing files side by side with Claude, reviewing diffs |
+| Claude Code | **ClaudeCode** launcher → Linux desktop → Terminal → `claude` | **VSCode** launcher with the Claude Code extension |
+| Codex | **Codex CLI** launcher → Linux desktop → Terminal → `codex` | **VSCode** launcher with the Codex extension |
+| Best for | Terminal-native work, long agentic runs | Editing files side by side with the agent, reviewing diffs |
 | Setup | Project owner enables the launcher | Project owner enables the launcher, then you install the extension yourself |
-| New session | ~10 minutes to provision | Standard launcher startup |
+| Signing in | Claude Code: your Claude account. Codex: the HBS ChatGPT workspace | Claude Code: your Claude account. Codex: an OpenAI API key |
 
-Both bill Claude usage to your Claude account and compute to your RCP project. See
+Compute is billed to your RCP project by the hour, whichever tool and launcher you use. See
 [the setup guide](claude_code_setup.md) for how to choose.
 
 ---
 
 ## Getting help
 
-Questions about Claude Code or the RCP? The HBS Research Computing team can help.
+Questions about Claude Code, Codex, or the RCP? The HBS Research Computing Services team can help.
 
 📧 **[research@hbs.edu](mailto:research@hbs.edu)**
 
-For Claude Code itself, see Anthropic's [documentation](https://code.claude.com/docs/en/overview).
+For Claude Code, see Anthropic's [documentation](https://code.claude.com/docs/en/overview).
+For Codex, see OpenAI's documentation for the [CLI](https://learn.chatgpt.com/docs/codex/cli)
+and the [VS Code extension](https://learn.chatgpt.com/docs/codex/ide).
 
 ---
 

@@ -38,12 +38,13 @@ Use of AI tools at Harvard is subject to the University's
 [Harvard data risk classification levels](https://privsec.harvard.edu/classify-risk).
 
 **Most notably: do not put unpublished research data or other confidential material into a
-personal, non-Harvard AI account.** Whichever account you use, what Claude reads is sent to
-Anthropic. The difference is the agreement: under Harvard's, Anthropic may not train on your
-data. A personal subscription carries no such protection, so keep restricted data out of it.
+personal, non-Harvard AI account.** Whichever account you use, what the agent reads is sent
+to Anthropic (for Claude Code) or OpenAI (for Codex). The difference is the agreement: under
+Harvard's, neither company may train on your data. A personal account carries no such
+protection, so keep restricted data out of it.
 
 **Harvard-provided AI tools are vetted for data up to Level 3.** That includes Claude,
-OpenAI, and others accessed through a Harvard account — use them rather than a personal
+OpenAI, and others accessed through a Harvard account. Use them rather than a personal
 account whenever your data classification is uncertain.
 
 See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.

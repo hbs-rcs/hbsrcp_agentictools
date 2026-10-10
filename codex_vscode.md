@@ -113,7 +113,7 @@ Log in if prompted. On the **API keys** page, click **Create new secret key**.
 Fill in the form:
 
 1. **Owned by:** leave it on **You**.
-2. **Name:** give the key a name you will recognize, such as `rcp-codex`.
+2. **Name:** give the key a name you will recognize.
 3. **Project:** choose the OpenAI project the key should belong to.
 4. **Expiration:** choose how long the key lasts. A short expiration limits the damage if
    the key leaks. Avoid **Never**.

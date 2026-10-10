@@ -117,13 +117,9 @@ Fill in the form:
 3. **Project:** choose the OpenAI project the key should belong to. If you have no other
    projects, leave it on **Default project**.
 4. **Expiration:** choose how long the key lasts. A short expiration limits the damage if
-   the key leaks. Avoid **Never**.
+   the key leaks. Avoid **Never**. Then click **Create secret key**.
 
-   ![The Create new secret key form with the Expiration dropdown open, showing 1 day, 7 days, 30 days, Never, and Custom](img/codex-vscode-12-create-key-set-expiration.png)
-
-5. **Permissions:** choose what the key may do, then click **Create secret key**.
-
-   ![The Create new secret key form showing Permissions options All, Restricted, and Read only, and a Create secret key button](img/codex-vscode-13-create-key-set-permissions.png)
+   ![The Create new secret key form with the Create secret key button](img/codex-vscode-13-create-key-set-permissions.png)
 
 OpenAI shows the key once. Click **Copy**, then **Done**.
 

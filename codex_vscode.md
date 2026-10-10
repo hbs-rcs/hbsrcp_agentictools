@@ -119,13 +119,13 @@ Fill in the form:
 4. **Expiration:** choose how long the key lasts. A short expiration limits the damage if
    the key leaks. Avoid **Never**. Then click **Create secret key**.
 
-   ![The Create new secret key form with the Create secret key button](img/codex-vscode-13-create-key-set-permissions.png)
+   ![The Create new secret key form with the Create secret key button](img/codex-vscode-12-create-key-set-permissions.png)
 
 OpenAI shows the key once. Click **Copy**, then **Done**. If you want to reuse the key, for
 example after you Terminate a session, save it in a password manager. If you lose it, you can
 create a new one.
 
-![The Save your key dialog, with the key blacked out and a Copy button](img/codex-vscode-14-save-key.png)
+![The Save your key dialog, with the key blacked out and a Copy button](img/codex-vscode-13-save-key.png)
 
 > **🔒 Treat this key like a password.** Anyone who has it can use your OpenAI account. Do
 > not paste it into a shared document, a ticket, a chat, or a
@@ -138,7 +138,7 @@ create a new one.
 Return to the **CODEX** tab in RCP, paste the key into **Enter your OpenAI API key**, and
 click **OK**.
 
-![The Codex panel with an API key pasted into the entry field and an OK button](img/codex-vscode-15-paste-key.png)
+![The Codex panel with an API key pasted into the entry field and an OK button](img/codex-vscode-14-paste-key.png)
 
 ---
 
@@ -147,7 +147,7 @@ click **OK**.
 Codex is now signed in. The panel shows a **Do anything** prompt box at the bottom. Type
 requests there.
 
-![The Codex panel in VS Code, docked to the right of the editor, with an empty Do anything prompt box](img/codex-vscode-16-codex-panel.png)
+![The Codex panel in VS Code, docked to the right of the editor, with an empty Do anything prompt box](img/codex-vscode-15-codex-panel.png)
 
 ---
 

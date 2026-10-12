@@ -35,9 +35,6 @@ on day one:
 | Switch models | `/model` | `/model` |
 | Change what the agent may do without asking | `/config` (permission mode) | `/permissions` |
 
-Checking usage is the habit to build on RCP. See
-[Cost, billing, and data handling](cost_and_data.md).
-
 Full lists: [Claude Code slash commands](https://code.claude.com/docs/en/slash-commands) and
 the [Codex CLI documentation](https://learn.chatgpt.com/docs/codex/cli).
 

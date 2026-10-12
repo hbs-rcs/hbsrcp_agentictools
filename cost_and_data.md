@@ -124,7 +124,7 @@ generally falls at Level 2 or above, and Level 2+ data is not to be shared with 
 non-Harvard AI tools. Harvard-provided AI tools, including the HBS Claude enterprise account
 and the HBS ChatGPT workspace, are vetted up to Level 3.
 
-### What "runs in your project space" does and doesn't protect
+### What stays on RCP and what doesn't
 
 Running Claude Code or Codex on RCP means the *files* stay on RCP. It does **not** mean the
 *conversation* does. Anything the agent reads in order to answer you, such as file contents,

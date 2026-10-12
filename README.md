@@ -21,7 +21,7 @@ reasons:
 - **Scoped access.** The agent reads and writes inside the project space and nowhere else,
   which reduces the risk of data reaching unintended destinations. Note that this scopes
   which *files* it can touch. Whatever it reads is still sent to Anthropic or OpenAI to
-  generate a response. See [what this does and doesn't protect](cost_and_data.md#what-runs-in-your-project-space-does-and-doesnt-protect).
+  generate a response. See [what stays on RCP and what doesn't](cost_and_data.md#what-stays-on-rcp-and-what-doesnt).
 - **Scale.** An RCP session gives you far more memory and CPU than a laptop, and your project
   space is attached to it, so the agent works on your data where it already lives, at full
   size, rather than on a copy cut down to fit a local machine.

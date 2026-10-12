@@ -1,29 +1,31 @@
 # Cost, billing, and data handling
 
-Two things about running Claude Code on RCP surprise people: **you are being billed twice**,
-and **the data rules depend on which Claude account you logged in with**. This page covers
-both.
+Two things about running Claude Code or Codex on RCP surprise people: **two meters are
+running at once**, and **the data rules depend on which account you signed in with**. This
+page covers both.
 
 ---
 
 ## The two-meter problem
 
-When you run Claude Code on RCP, two independent meters are running:
+When you run Claude Code or Codex on RCP, two independent meters are running:
 
 | Meter | What it charges for | Who bills you | Where you see it |
 |---|---|---|---|
 | **RCP compute** | The session's CPU/GPU/storage, per hour | HBS, to your project | **Cost to Date** on the session tile |
-| **Claude tokens** | Text Claude reads and writes | Anthropic, to your Claude account | `/cost` in Claude Code; your Claude account |
+| **Claude Code usage** | Tokens: text Claude reads and writes | Anthropic, to your Claude account | `/cost` in Claude Code; your Claude account |
+| **Codex usage** | Text Codex reads and writes | Counts against your ChatGPT plan's limits when you sign in with ChatGPT | `/status` in Codex |
 
-They are unrelated. A session sitting idle costs RCP compute and zero tokens. A heavy Claude
-session on a cheap node costs few RCP dollars and many tokens. **Watch both.**
+They are unrelated. A session sitting idle costs RCP compute and no usage. A heavy agent
+session on a cheap node costs few RCP dollars and a lot of usage. **Watch both.**
 
 ---
 
 ## RCP compute costs
 
 You choose the hourly rate when you create the session. The configuration dropdown lists
-every option with its rate beside it. A few, to show the range:
+every option with its rate beside it. In the VSCode launcher, the options span a wide range.
+A few of them:
 
 | Configuration | Resources | Approx. rate |
 |---|---|---|
@@ -35,44 +37,55 @@ every option with its rate beside it. A few, to show the range:
 | Memory-Optimized-r7i.48xlarge | 192 vCPU, 1536 GiB RAM | ~\$12.70/h |
 
 *A partial list, with rates as shown in the RCP launcher at the time of writing. More
-configurations are available — check the dropdown for the full set and current pricing.*
+configurations are available, so check the dropdown for the full set and current pricing.*
 
-**Claude Code itself needs almost nothing.** It is a text interface to a remote model; the
-computation happens at Anthropic. Size the configuration for your *analysis*, not for Claude.
-A general-purpose node gives identical Claude performance to a `g6.12xlarge` at roughly 1/50th
-the rate, or to an `r7i.48xlarge` at roughly 1/140th.
+**Claude Code and Codex need almost nothing.** Each is a text interface to a remote model,
+and the computation happens at Anthropic or OpenAI. Size the configuration for your
+*analysis*, not for the agent. A general-purpose node gives the same agent performance as a
+`g6.12xlarge` at roughly 1/50th the rate, or as an `r7i.48xlarge` at roughly 1/140th.
+
+The ClaudeCode launcher has two configurations: `t3.xlarge` at about \$0.17/h and
+`t3.2xlarge` at about \$0.33/h. The Codex CLI launcher has a single configuration,
+`t3.xlarge`, at about \$0.17/h. More configurations will be added to both launchers.
 
 **A session left running overnight on a large node costs more than a month of general-purpose
 use.** Stop your sessions.
 
 ---
 
-## Claude token costs
+## Usage costs
 
 Claude Code usage is tied to your Claude account (HBS enterprise or personal) and **billed
-separately to that account**. Unlike a fixed-cost license, it is **metered by tokens** — the
+separately to that account**. Unlike a fixed-cost license, it is **metered by tokens**: the
 more Claude reads, writes, and processes, the more it costs.
 
-What drives token cost up:
+Codex usage with ChatGPT sign-in **counts against your ChatGPT plan's usage limits**. Heavy
+use means reaching those limits sooner.
+
+The same things drive usage up for both tools:
 
 - **Long conversations.** The entire history is re-sent with every turn. A conversation that
-  has been running for two hours costs more *per message* than a fresh one.
-- **Large files.** Asking Claude to read a big CSV or a long log file puts all of it into
+  has been running for two hours uses more *per message* than a fresh one.
+- **Large files.** Asking the agent to read a big CSV or a long log file puts all of it into
   context.
 - **Large codebases.** Searching across many files reads many files.
-- **Repeated runs.** Asking the same broad question five different ways costs five times.
-- **Larger models.** More capable models cost more per token. Match the model to the task.
+- **Repeated runs.** Asking the same broad question five different ways uses five times as
+  much.
+- **Larger models and higher effort.** More capable models, and higher reasoning effort, use
+  more. Match the model to the task.
 
 ### Keeping it down
 
-- **`/cost`** shows usage for the current session. Check it.
-- **`/clear`** between unrelated tasks. This is the single biggest lever — it resets the
-  history that you are otherwise paying to re-send every turn.
-- **`/compact`** when you need continuity but the history has grown.
-- **Point at paths, don't paste contents.** `"read src/clean.R"` costs less than pasting the
-  file, and Claude can read only the parts it needs.
-- **Be specific.** A focused question uses fewer tokens than an open-ended one and gets a
-  better answer.
+- **Check your usage.** Run `/cost` in Claude Code or `/status` in Codex.
+- **Start fresh between unrelated tasks.** Run `/clear` in Claude Code or `/new` in Codex.
+  This is the single biggest lever, because it drops the history you would otherwise re-send
+  every turn.
+- **Run `/compact`** when you need continuity but the history has grown. It works in both
+  tools.
+- **Point at paths, don't paste contents.** `"read src/clean.R"` uses less than pasting the
+  file, and the agent can read only the parts it needs.
+- **Be specific.** A focused question uses less than an open-ended one and gets a better
+  answer.
 - **Break large tasks into steps** rather than asking for a whole project at once.
 - **Don't let it run unattended for hours.** Check in on long agentic tasks.
 
@@ -82,13 +95,23 @@ What drives token cost up:
 
 ### Which account are you using?
 
-This determines what you may put into a Claude Code session.
+This determines what you may put into a session.
+
+**Claude Code**
 
 | Account | Data handling |
 |---|---|
 | **HBS Claude enterprise** | Covered by HBS's agreement with Anthropic, which prohibits training on your data. Approved data levels per HBS policy. |
 | **Personal Claude Pro / Max** | Not covered by HBS's agreement with Anthropic. **Do not use with unpublished research or confidential data.** |
 | **Anthropic Console (API key)** | Depends on whose Console account. Check before using with project data. |
+
+**Codex**
+
+| Account | Data handling |
+|---|---|
+| **HBS ChatGPT workspace** | Covered by Harvard's agreement with OpenAI. Approved data levels per HBS policy. |
+| **Personal ChatGPT account** | Not covered by Harvard's agreement with OpenAI. **Do not use with unpublished research or confidential data.** |
+| **OpenAI API key** | Depends on whose OpenAI account the key belongs to. Check before using with project data. |
 
 ### Harvard policy
 
@@ -98,51 +121,54 @@ Use of AI tools at Harvard is governed by the
 
 The rule people most often get wrong: **unpublished research data is not Level 1.** It
 generally falls at Level 2 or above, and Level 2+ data is not to be shared with personal,
-non-Harvard AI tools. Harvard-provided AI tools, including the HBS Claude enterprise account,
-are vetted up to Level 3.
+non-Harvard AI tools. Harvard-provided AI tools, including the HBS Claude enterprise account
+and the HBS ChatGPT workspace, are vetted up to Level 3.
 
 ### What "runs in your project space" does and doesn't protect
 
-Running Claude Code on RCP means the *files* stay on RCP. It does **not** mean the
-*conversation* does. Anything Claude reads in order to answer you — file contents, query
-results, data you paste — is sent to Anthropic's API to generate the response.
+Running Claude Code or Codex on RCP means the *files* stay on RCP. It does **not** mean the
+*conversation* does. Anything the agent reads in order to answer you, such as file contents,
+query results, or data you paste, is sent to Anthropic or OpenAI to generate the response.
 
 So the containment benefit is real but specific:
 
-- ✅ Claude can only read and write inside your session's scope.
+- ✅ The agent can only read and write inside your session's scope.
 - ✅ A bad command damages the session, not your laptop.
 - ✅ Data isn't being copied to a personal machine to work on.
-- ✅ Under the HBS enterprise agreement, Anthropic may not train on what you send.
-- ❌ It does **not** mean data never leaves RCP. What Claude reads, Anthropic receives.
+- ✅ Under Harvard's agreements, Anthropic and OpenAI may not train on what you send.
+- ❌ It does **not** mean data never leaves RCP. What the agent reads, Anthropic or OpenAI
+  receives.
 
-Practical consequence: **be deliberate about what you point Claude at.** Asking it to debug a
-script is different from asking it to read 10,000 rows of record-level data. Prefer schemas,
-summary statistics, and small synthetic samples over real records whenever they'd answer the
-question just as well.
+Practical consequence: **be deliberate about what you point the agent at.** Asking it to
+debug a script is different from asking it to read 10,000 rows of record-level data. Prefer
+schemas, summary statistics, and small synthetic samples over real records whenever they'd
+answer the question just as well.
 
 ---
 
 ## Best practices for responsible use
 
-- **Stop sessions when you're done.** Don't leave them running indefinitely — compute accrues
-  whether or not you are using it.
-- **Right-size the configuration.** Claude Code does not need a large or GPU node.
-- **Be specific and concise** in your requests. Focused prompts use fewer tokens.
-- **Avoid pasting very large files or datasets** into the conversation. Point Claude to the
-  file path instead.
+- **Stop sessions when you're done.** Don't leave them running indefinitely, because compute
+  accrues whether or not you are using it.
+- **Right-size the configuration.** Neither tool needs a large or GPU node.
+- **Be specific and concise** in your requests. Focused prompts use less.
+- **Avoid pasting very large files or datasets** into the conversation. Point the agent to
+  the file path instead.
 - **Break large tasks into smaller steps** rather than generating an entire project at once.
 - **Check in periodically** on long-running tasks rather than letting a session run
   unattended for hours.
-- **Use Git.** Claude Code can change many files quickly; Git lets you review and roll back.
-- **Keep confidential data out of personal accounts.** If you are not on an HBS enterprise
-  account, do not share confidential, sensitive, or restricted information.
-- **State data rules in your `CLAUDE.md`** so they apply to every session automatically. See
+- **Use Git.** The agent can change many files quickly; Git lets you review and roll back.
+- **Keep confidential data out of personal accounts.** If you are not on a Harvard account,
+  do not share confidential, sensitive, or restricted information.
+- **State data rules in your instruction file** (`CLAUDE.md` for Claude Code, `AGENTS.md` for
+  Codex) so they apply to every session automatically. See
   [Tips and patterns](rcp_tips_tricks.md#the-claudemd-file).
 
 ---
 
 ## Getting help
 
-Questions about cost, billing, or whether a particular dataset can be used with Claude Code:
+Questions about cost, billing, or whether a particular dataset can be used with Claude Code
+or Codex:
 
 📧 **[research@hbs.edu](mailto:research@hbs.edu)**

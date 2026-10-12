@@ -36,6 +36,31 @@ If you open the Workbench and do not see the launcher you expect, this is almost
 RCP does not supply an account for either tool. Claude Code signs in with a Claude account,
 and Codex signs in with an OpenAI account.
 
+### Getting an HBS account
+
+**Codex.** Codex is part of every HBS ChatGPT account.
+
+- **Faculty and full-time staff** receive ChatGPT when they join HBS, so there is nothing to
+  request.
+- **Contractors and other non-full-time staff** can request ChatGPT and Codex through a
+  ticket to ITHelp. The contractor's department must also approve the request.
+
+**Claude.** HBS has a limited number of Claude licenses, so Claude accounts are not broadly
+available.
+
+- **Faculty** can request an account through the [Faculty Claude Access Request Form](https://hbs.service-now.com/support?id=sc_cat_item&sys_id=394b19ab2b000b10e888f985d391bf3b).
+- **Staff** should use Codex and ChatGPT first. Staff requests for Claude are still accepted
+  through the [Staff Claude Code Access Request Form](https://hbs.service-now.com/support?id=sc_cat_item&sys_id=c9d760e047464b10ee2343f4116d43bf), but they go on a waitlist and are processed
+  as licenses become available.
+- **RAs** should talk to their faculty member. RSS works with faculty to decide whether an RA
+  needs a Claude account, and submits the request if so.
+
+If you are not sure which applies to you, open a ticket with ITHelp.
+
+> **⚠️ Personal accounts are permitted on RCP, but they are not covered by Harvard's
+> agreements.** That means Anthropic or OpenAI may use your data to train their models. Keep
+> confidential, sensitive, and restricted data out of personal accounts.
+
 ### Claude Code
 
 | Account type | How you log in | Data handling |
@@ -51,11 +76,6 @@ and Codex signs in with an OpenAI account.
 
 If you are not on an HBS enterprise account, **do not share confidential, sensitive, or
 restricted information** with Claude Code.
-
-> **TODO — HBS account provisioning.** Add the local details here before publishing:
-> - How to request an HBS Claude enterprise seat: `<URL or process>`
-> - Who approves it: `<role / email>`
-> - Whether personal accounts are permitted for project data: `<yes/no + conditions>`
 
 ### Codex
 

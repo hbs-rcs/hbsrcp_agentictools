@@ -8,9 +8,6 @@ Maintained by [HBS Research Computing Services](mailto:research@hbs.edu). These 
 written for HBS researchers, RAs, and faculty who already have an RCP project space and want
 to use these tools against the data and code that live there.
 
-> Most of this page is about Claude Code. Using Codex instead? Start with the
-> [Codex CLI launcher guide](codex_terminal.md) or [Codex in VS Code](codex_vscode.md).
-
 ---
 
 ## Why run these tools on RCP?

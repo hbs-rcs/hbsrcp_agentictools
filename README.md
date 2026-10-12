@@ -55,8 +55,8 @@ See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 | **[Setup — start here](claude_code_setup.md)** | Prerequisites, choosing a launcher, accounts and authentication |
 | [Claude Code launcher (Terminal)](claude_code_terminal.md) | The dedicated Claude Code launcher, run from a Terminal window |
 | [Claude Code in VS Code](claude_code_vscode.md) | The VS Code launcher plus the Claude Code extension |
-| [Codex CLI launcher (Terminal)](codex_terminal.md) | OpenAI's Codex CLI, run from a Terminal and signed in with the HBS ChatGPT workspace |
-| [Codex in VS Code](codex_vscode.md) | The VS Code launcher plus the Codex extension, signed in with an OpenAI API key |
+| [Codex CLI launcher (Terminal)](codex_terminal.md) | OpenAI's Codex CLI, run from a Terminal window |
+| [Codex in VS Code](codex_vscode.md) | The VS Code launcher plus the Codex extension |
 | [Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md) | Getting good results; context management; reproducibility |
 | [Cost, billing, and data handling](cost_and_data.md) | Token billing vs. compute billing; responsible use |
 
@@ -95,5 +95,5 @@ and the [VS Code extension](https://learn.chatgpt.com/docs/codex/ide).
 
 ## Contributing
 
-These guides live in the open so they can be corrected quickly. If a screenshot is stale, a
-step has changed, or you found a pattern worth sharing, open an issue or a pull request.
+If a screenshot is stale, a step has changed, or you found a pattern worth sharing, open an
+issue or a pull request.

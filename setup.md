@@ -43,7 +43,8 @@ and Codex signs in with an OpenAI account.
 - **Faculty and full-time staff** receive ChatGPT when they join HBS, so there is nothing to
   request.
 - **Contractors and other non-full-time staff** can request ChatGPT and Codex through a
-  ticket to ITHelp. The contractor's department must also approve the request.
+  [ticket to IT Help](https://hbs.service-now.com/support?id=sc_cat_item&sys_id=2c32127cdb29881009442c86059619b0).
+  The contractor's department must also approve the request.
 
 **Claude.** HBS has a limited number of Claude licenses, so Claude accounts are not broadly
 available.
@@ -55,7 +56,9 @@ available.
 - **RAs** should talk to their faculty member. RSS works with faculty to decide whether an RA
   needs a Claude account, and submits the request if so.
 
-If you are not sure which applies to you, open a ticket with ITHelp.
+If you are not sure which applies to you,
+[submit a ticket to IT Help](https://hbs.service-now.com/support?id=sc_cat_item&sys_id=2c32127cdb29881009442c86059619b0)
+or email [ithelp@hbs.edu](mailto:ithelp@hbs.edu).
 
 > **⚠️ Personal accounts are permitted on RCP, but they are not covered by Harvard's
 > agreements.** That means Anthropic or OpenAI may use your data to train their models. Keep

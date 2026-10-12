@@ -72,7 +72,7 @@ like to work:
 |---|---|---|
 | Claude Code | **ClaudeCode** launcher → Linux desktop → Terminal → `claude` | **VSCode** launcher with the Claude Code extension |
 | Codex | **Codex CLI** launcher → Linux desktop → Terminal → `codex` | **VSCode** launcher with the Codex extension |
-| Best for | Terminal-native work, long agentic runs | Editing files side by side with the agent, reviewing diffs |
+| Best for | Terminal-native work, no-code or low-code work, long agentic runs | Editing files side by side with the agent, reviewing diffs |
 | Setup | Project owner enables the launcher | Project owner enables the launcher, then you install the extension yourself |
 | Signing in | Claude Code: your Claude account. Codex: the HBS ChatGPT workspace | Claude Code: your Claude account. Codex: an OpenAI API key |
 

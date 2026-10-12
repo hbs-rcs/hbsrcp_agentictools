@@ -101,9 +101,10 @@ information** with Codex.
 Each tool has its own terminal launcher, and both can also run as an extension in the VS Code
 launcher. Either way, you get the same underlying tool.
 
-### Use a **terminal launcher** if…
+### Use the **ClaudeCode** or **Codex CLI** launcher if…
 
 - You are comfortable in a terminal.
+- You want to do no-code or low-code work.
 - You want the full command-line experience, including long agentic runs.
 - You want a lean environment with nothing else in the way.
 

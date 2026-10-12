@@ -125,7 +125,7 @@ under version control.
 
 ## Where to go next
 
-- **[Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md)** — how to get good results without
+- **[Tips, patterns, and instruction files](rcp_tips_tricks.md)** — how to get good results without
   burning tokens
 - **[Cost, billing, and data handling](cost_and_data.md)** — the two-meter problem, in detail
 

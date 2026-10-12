@@ -150,5 +150,5 @@ keys) survives a **Stop** but not a **Terminate**. Work you care about belongs i
 
 1. Confirm your project owner has enabled the launcher.
 2. Pick a launcher and follow its guide.
-3. Using Claude Code? Read [Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md). It is the
-   difference between Claude Code being useful and being expensive.
+3. Read [Tips, patterns, and instruction files](rcp_tips_tricks.md). It is the difference
+   between the agent being useful and being expensive.

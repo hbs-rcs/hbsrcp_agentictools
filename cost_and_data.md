@@ -162,7 +162,7 @@ answer the question just as well.
   do not share confidential, sensitive, or restricted information.
 - **State data rules in your instruction file** (`CLAUDE.md` for Claude Code, `AGENTS.md` for
   Codex) so they apply to every session automatically. See
-  [Tips and patterns](rcp_tips_tricks.md#the-claudemd-file).
+  [Tips and patterns](rcp_tips_tricks.md#instruction-files-claudemd-and-agentsmd).
 
 ---
 

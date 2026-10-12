@@ -57,7 +57,7 @@ See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 | [Claude Code in VS Code](claude_code_vscode.md) | The VS Code launcher plus the Claude Code extension |
 | [Codex CLI launcher (Terminal)](codex_terminal.md) | OpenAI's Codex CLI, run from a Terminal window |
 | [Codex in VS Code](codex_vscode.md) | The VS Code launcher plus the Codex extension |
-| [Tips, patterns, and `CLAUDE.md`](rcp_tips_tricks.md) | Getting good results; context management; reproducibility |
+| [Tips, patterns, and instruction files](rcp_tips_tricks.md) | Getting good results; context management; reproducibility |
 | [Cost, billing, and data handling](cost_and_data.md) | Token billing vs. compute billing; responsible use |
 
 ---

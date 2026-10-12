@@ -72,11 +72,6 @@ or email [ithelp@hbs.edu](mailto:ithelp@hbs.edu).
 | **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | Not covered by HBS's agreement — keep restricted data out |
 | **Anthropic Console (API key)** | `Anthropic Console` | Pay-as-you-go API billing |
 
-> **⚠️ Claude usage is billed to *your* Claude account, not to your RCP project.** RCP bills
-> you for compute; Anthropic bills you for tokens. These are two separate meters running at
-> the same time. Read [Cost, billing, and data handling](cost_and_data.md) before you start
-> long or repeated sessions.
-
 If you are not on an HBS enterprise account, **do not share confidential, sensitive, or
 restricted information** with Claude Code.
 
@@ -93,6 +88,11 @@ want to use the HBS ChatGPT workspace, use the Codex CLI launcher.
 
 If you are not on a Harvard account, **do not share confidential, sensitive, or restricted
 information** with Codex.
+
+> **⚠️ Your RCP project pays only for compute.** Claude Code usage is billed to your Claude
+> account, and Codex usage runs on your ChatGPT or OpenAI account. Read
+> [Cost, billing, and data handling](cost_and_data.md) before you start long or repeated
+> sessions.
 
 ---
 

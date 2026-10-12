@@ -5,7 +5,7 @@ panel beside your files, and each change it proposes appears in the editor as a
 before-and-after you accept or reject.
 
 > Prefer a plain terminal? See the [Claude Code launcher guide](claude_code_terminal.md).
-> New to all of this? Start with [Setup](claude_code_setup.md).
+> New to all of this? Start with [Setup](setup.md).
 
 > **⚠️ Claude Code usage is billed separately to your HBS or personal Claude account**, and
 > metered by tokens. Your RCP compute is billed separately again. See
@@ -16,7 +16,7 @@ before-and-after you accept or reject.
 ## Step 1 — Launch a VS Code session
 
 > **⚠️ Important:** Please ensure that the project owner has
-> [enabled the VS Code launcher](claude_code_setup.md#2-your-project-owner-must-enable-the-launcher).
+> [enabled the VS Code launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
 
 Inside RCP, go to the **Workbench** tab and find **VSCode** among the available software
 options.
@@ -63,7 +63,7 @@ in the left activity bar.
 
 > **⚠️ The extension does not survive a Terminate.** It persists if you **Stop** the session,
 > but a terminated session resets to a clean environment and you will reinstall it. See
-> [Stop vs. Terminate](claude_code_setup.md#one-thing-to-know-before-you-start-stop-vs-terminate).
+> [Stop vs. Terminate](setup.md#one-thing-to-know-before-you-start-stop-vs-terminate).
 
 ---
 

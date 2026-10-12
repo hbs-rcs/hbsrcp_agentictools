@@ -9,7 +9,7 @@ you a Linux desktop where Claude Code runs from a Terminal window.
 This guide walks through finding the launcher, opening a Terminal, and starting a session.
 
 > Prefer working in an editor? See [Claude Code in VS Code](claude_code_vscode.md) instead.
-> New to all of this? Start with [Setup](claude_code_setup.md).
+> New to all of this? Start with [Setup](setup.md).
 
 > **⚠️ Claude Code usage is billed separately to your HBS or personal Claude account.**
 > Usage is metered by **tokens** — the units of text Claude reads and writes — and costs add
@@ -31,7 +31,7 @@ that space, which also reduces the risk of data reaching unintended destinations
 ## Step 1 — Find Claude Code on the RCP
 
 > **⚠️ Prerequisite:** The project owner must have
-> [enabled the Claude Code launcher](claude_code_setup.md#2-your-project-owner-must-enable-the-launcher).
+> [enabled the Claude Code launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
 > Creating a new Claude Code session takes about **10 minutes** to provision. Starting a
 > session you previously **Stopped** is much faster.
 
@@ -116,7 +116,7 @@ you, or by installing it yourself in the Terminal.
 
 > **⚠️ Stop, don't Terminate.** Everything you customize and install persists across sessions
 > **only if you Stop** your session. **Terminating** resets the environment and removes your
-> changes. See [Stop vs. Terminate](claude_code_setup.md#one-thing-to-know-before-you-start-stop-vs-terminate).
+> changes. See [Stop vs. Terminate](setup.md#one-thing-to-know-before-you-start-stop-vs-terminate).
 
 Anything you want to keep permanently belongs in `/studies/<yourprojectspacename>`, ideally
 under version control.

@@ -11,7 +11,7 @@ workspace.
 ## Step 1: Launch a VS Code session
 
 > **⚠️ Important:** Please ensure that the project owner has
-> [enabled the VS Code launcher](claude_code_setup.md#2-your-project-owner-must-enable-the-launcher).
+> [enabled the VS Code launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
 
 Inside RCP, go to the **Workbench** tab and find **VSCode** among the available software
 options.
@@ -68,7 +68,7 @@ Once installed, a panel opens on the right of the editor with **CHAT** and **COD
 
 > **⚠️ The extension does not survive a Terminate.** It persists if you **Stop** the session,
 > but a terminated session resets to a clean environment and you will reinstall it. See
-> [Stop vs. Terminate](claude_code_setup.md#one-thing-to-know-before-you-start-stop-vs-terminate).
+> [Stop vs. Terminate](setup.md#one-thing-to-know-before-you-start-stop-vs-terminate).
 
 ---
 

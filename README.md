@@ -52,7 +52,7 @@ See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 
 | Guide | What it covers |
 |---|---|
-| **[Setup — start here](claude_code_setup.md)** | Prerequisites, choosing a launcher, accounts and authentication |
+| **[Setup — start here](setup.md)** | Prerequisites, choosing a launcher, accounts and authentication |
 | [Claude Code launcher (Terminal)](claude_code_terminal.md) | The dedicated Claude Code launcher, run from a Terminal window |
 | [Claude Code in VS Code](claude_code_vscode.md) | The VS Code launcher plus the Claude Code extension |
 | [Codex CLI launcher (Terminal)](codex_terminal.md) | OpenAI's Codex CLI, run from a Terminal window |
@@ -77,7 +77,7 @@ like to work:
 | Signing in | Claude Code: your Claude account. Codex: the HBS ChatGPT workspace | Claude Code: your Claude account. Codex: an OpenAI API key |
 
 Compute is billed to your RCP project by the hour, whichever tool and launcher you use. See
-[the setup guide](claude_code_setup.md) for how to choose.
+[the setup guide](setup.md) for how to choose.
 
 ---
 

@@ -180,7 +180,7 @@ Codex to install it for you or by installing it yourself in the Terminal.
 
 > **⚠️ Stop, don't Terminate.** Everything you customize and install persists across sessions
 > **only if you Stop** your session. **Terminating** resets the environment and removes your
-> changes. See [Stop vs. Terminate](claude_code_setup.md#one-thing-to-know-before-you-start-stop-vs-terminate).
+> changes. See [Stop vs. Terminate](setup.md#one-thing-to-know-before-you-start-stop-vs-terminate).
 
 Anything you want to keep permanently belongs in `/studies/<yourprojectspacename>`, ideally
 under version control.

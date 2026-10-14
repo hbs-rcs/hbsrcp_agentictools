@@ -32,7 +32,7 @@ on day one:
 | Summarize the conversation so far to free up context | `/compact` | `/compact` |
 | Check usage | `/cost` | `/status` |
 | Generate a starting instruction file | `/init` (creates `CLAUDE.md`) | `/init` (creates `AGENTS.md`) |
-| Switch models | `/model` | `/model` |
+| Switch models and reasoning effort | `/model` | `/model` |
 | Change what the agent may do without asking | `/config` (permission mode) | `/permissions` |
 
 Full lists: [Claude Code slash commands](https://code.claude.com/docs/en/slash-commands) and

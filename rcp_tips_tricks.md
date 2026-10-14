@@ -28,7 +28,7 @@ on day one:
 
 | What you want to do | Claude Code | Codex |
 |---|---|---|
-| Wipe the conversation and start fresh | `/clear` | `/new` |
+| Start a new conversation with a clear context | `/clear` | `/new` |
 | Summarize the conversation so far to free up context | `/compact` | `/compact` |
 | Check usage | `/cost` | `/status` |
 | Generate a starting instruction file | `/init` (creates `CLAUDE.md`) | `/init` (creates `AGENTS.md`) |

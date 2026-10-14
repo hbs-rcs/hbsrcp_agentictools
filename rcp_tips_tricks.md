@@ -35,6 +35,16 @@ on day one:
 | Switch models and reasoning effort | `/model` | `/model` |
 | Change what the agent may do without asking | `/config` (permission mode) | `/permissions` |
 
+The Codex column lists commands for the Codex CLI. In the Codex panel in VS Code, typing `/`
+opens a different menu: it includes **Init**, **Status**, and **Reasoning**, but not New or
+Compact. Some actions are buttons instead:
+
+- **New chat:** click the pencil icon at the top right of the panel.
+- **Change the model:** click **Select model**, the round icon on the right side of the prompt
+  box, or press **Ctrl+Shift+M**.
+- **Change permissions:** click the hand icon in the prompt box (see
+  [Codex in VS Code](codex_vscode.md#choosing-a-permission-mode)).
+
 Full lists: [Claude Code slash commands](https://code.claude.com/docs/en/slash-commands) and
 the [Codex CLI documentation](https://learn.chatgpt.com/docs/codex/cli).
 

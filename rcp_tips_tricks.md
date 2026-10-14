@@ -160,14 +160,15 @@ Then, as you work:
 ## Safety
 
 **Review before you accept.** Both tools can ask before they act, but they draw the line in
-different places. Claude Code in **Manual** mode asks before every file edit or command.
+different places. Claude Code's default mode (called **Manual** in VS Code) asks before every
+file edit or command.
 Codex's default, **Ask for approval**, edits files and runs commands in your workspace
 without asking, and only asks before using the internet or editing files outside it. When a
 prompt appears, read what the agent is about to do, particularly for anything that deletes,
 moves, or overwrites.
 
-**Keep permissions strict while you're learning.** In Claude Code, use **Manual** or
-**Plan**. In Codex, stay on **Ask for approval** and avoid **Full Access**. Since Codex edits
+**Keep permissions strict while you're learning.** In Claude Code, use the default mode
+(**Manual** in VS Code) or **Plan** mode. In Codex, stay on **Ask for approval** and avoid **Full Access**. Since Codex edits
 workspace files without asking, commit with Git before each task so you can review and undo
 its changes. Loosening permissions is reasonable once you know what a task involves;
 loosening them on day one is how files disappear.

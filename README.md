@@ -58,7 +58,7 @@ See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 | [Codex CLI launcher (Terminal)](codex_terminal.md) | OpenAI's Codex CLI, run from a Terminal window |
 | [Codex in VS Code](codex_vscode.md) | The VS Code launcher plus the Codex extension |
 | [Tips, patterns, and instruction files](rcp_tips_tricks.md) | Getting good results; context management; reproducibility |
-| [Cost, billing, and data handling](cost_and_data.md) | Token billing vs. compute billing; responsible use |
+| [Cost, billing, and data handling](cost_and_data.md) | Usage vs. compute billing; data handling; responsible use |
 
 ---
 

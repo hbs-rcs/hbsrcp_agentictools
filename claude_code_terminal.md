@@ -3,7 +3,7 @@
 *Authors: Liz Kernan and Melissa Velez*
 
 [Claude Code](https://code.claude.com/docs/en/overview) is Anthropic's command-line AI coding
-assistant. On the HBS Research Computing Platform (RCP), the **Claude Code launcher** gives
+assistant. On the HBS Research Computing Platform (RCP), the **ClaudeCode** launcher gives
 you a Linux desktop where Claude Code runs from a Terminal window.
 
 This guide walks through finding the launcher, opening a Terminal, and starting a session.
@@ -31,19 +31,19 @@ that space, which also reduces the risk of data reaching unintended destinations
 ## Step 1 — Find Claude Code on the RCP
 
 > **⚠️ Prerequisite:** The project owner must have
-> [enabled the Claude Code launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
+> [enabled the ClaudeCode launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
 > Creating a new Claude Code session takes about **10 minutes** to provision. Starting a
 > session you previously **Stopped** is much faster.
 
-Inside RCP, go to the **Workbench** tab and look for the **Claude Code** launcher among the
+Inside RCP, go to the **Workbench** tab and look for the **ClaudeCode** launcher among the
 available software options.
 
 <img width="734" alt="The RCP Workbench launcher list, with the ClaudeCode launcher among the options" src="https://github.com/user-attachments/assets/024e7dde-6ed4-4690-b803-734680da968a" />
 
-Select **Claude Code** and launch a new session as you would for any other RCP launcher.
+Select **ClaudeCode** and launch a new session as you would for any other RCP launcher.
 
-*There is currently only one configuration in this launcher. Please let us know if additional
-configurations would be helpful for your use case — we are continually upgrading the system.*
+*There are currently two configurations in this launcher: `t3.xlarge` at about \$0.17/h and
+`t3.2xlarge` at about \$0.33/h.*
 
 ---
 
@@ -63,12 +63,14 @@ Once your session has started, click **Connect**.
 
 Claude Code runs inside a Linux desktop environment. To open a Terminal:
 
-1. Click the **oval/grid button** in the top-left corner of the desktop to open the
-   application menu.
+1. Click the **pill-shaped button** in the top-left corner of the desktop.
 
    <img width="900" alt="The Linux desktop with the application menu button highlighted in the top-left corner" src="https://github.com/user-attachments/assets/4b9e01d3-3c92-4431-ad2a-2eaaee559ac4" />
 
-2. In the app grid at the bottom right of the screen, find and click the **Terminal** icon.
+2. In the dock at the bottom of the screen, click the **grid of dots** to show all
+   applications.
+
+3. Find and click **Terminal**.
 
    <img width="600" alt="The application grid with the Terminal icon" src="https://github.com/user-attachments/assets/13811b66-9f1f-4756-899f-6cb868deb64c" />
 
@@ -110,7 +112,7 @@ From this session you can:
 
 ## Installing other software
 
-**The Claude Code launcher has Python installed by default.** You can install other software
+**The ClaudeCode launcher has Python installed by default.** You can install other software
 — R, additional Python packages, command-line tools — by asking Claude Code to install it for
 you, or by installing it yourself in the Terminal.
 

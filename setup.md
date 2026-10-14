@@ -53,7 +53,7 @@ available.
 - **Staff** should use Codex and ChatGPT first. Staff requests for Claude are still accepted
   through the [Staff Claude Code Access Request Form](https://hbs.service-now.com/support?id=sc_cat_item&sys_id=c9d760e047464b10ee2343f4116d43bf), but they go on a waitlist and are processed
   as licenses become available.
-- **RAs** should talk to their faculty member. RSS works with faculty to decide whether an RA
+- **RAs** should talk to their faculty member. Research Staff Services (RSS) works with faculty to decide whether an RA
   needs a Claude account, and submits the request if so.
 
 If you are not sure which applies to you,
@@ -70,7 +70,7 @@ or email [ithelp@hbs.edu](mailto:ithelp@hbs.edu).
 |---|---|---|
 | **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | Covered by HBS's agreement with Anthropic |
 | **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | Not covered by HBS's agreement — keep restricted data out |
-| **Anthropic Console (API key)** | `Anthropic Console` | Pay-as-you-go API billing |
+| **Anthropic Console (API key)** | `Anthropic Console` | Depends on whose Console account. Check before using with project data. |
 
 If you are not on an HBS enterprise account, **do not share confidential, sensitive, or
 restricted information** with Claude Code.
@@ -80,6 +80,7 @@ restricted information** with Claude Code.
 | Account type | How you sign in | Data handling |
 |---|---|---|
 | **HBS ChatGPT workspace** | Codex CLI launcher: `Sign in with ChatGPT` → HarvardKey → `hbs-chatgpt-edu` | Covered by Harvard's agreement with OpenAI |
+| **Personal ChatGPT account** | Codex CLI launcher: `Sign in with ChatGPT` → your own credentials | Not covered by Harvard's agreement with OpenAI. Keep restricted data out |
 | **OpenAI API key** | VS Code launcher: `Use API Key` | A key from a personal OpenAI account is not covered by Harvard's agreements |
 
 Signing in with ChatGPT only works in the Codex CLI launcher. The VS Code launcher has no

@@ -68,8 +68,8 @@ or email [ithelp@hbs.edu](mailto:ithelp@hbs.edu).
 
 | Account type | How you log in | Data handling |
 |---|---|---|
-| **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | Covered by HBS's agreement with Anthropic |
-| **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | Not covered by HBS's agreement — keep restricted data out |
+| **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | Covered by Harvard's agreement with Anthropic |
+| **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | Not covered by Harvard's agreement with Anthropic. Keep restricted data out |
 | **Anthropic Console (API key)** | `Anthropic Console` | Depends on whose Console account. Check before using with project data. |
 
 If you are not on an HBS enterprise account, **do not share confidential, sensitive, or

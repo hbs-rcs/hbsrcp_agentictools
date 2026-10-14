@@ -17,6 +17,8 @@ before-and-after you accept or reject.
 
 > **⚠️ Important:** Please ensure that the project owner has
 > [enabled the VS Code launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
+> Creating a new session takes about **10 minutes** to provision. Starting a session you
+> previously **Stopped** is much faster.
 
 Inside RCP, go to the **Workbench** tab and find **VSCode** among the available software
 options.

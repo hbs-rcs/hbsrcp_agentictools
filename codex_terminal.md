@@ -27,6 +27,8 @@ rather than your local machine or personal filesystem.
 
 > **⚠️ Prerequisite:** The project owner must enable the **Codex CLI** launcher under
 > **Project Management → Configure Services** before it appears in the Workbench.
+> Creating a new session takes about **10 minutes** to provision. Starting a session you
+> previously **Stopped** is much faster.
 
 Inside RCP, go to the **Workbench** tab and look for the **Codex CLI** launcher among the
 available software options.

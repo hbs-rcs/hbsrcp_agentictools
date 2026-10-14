@@ -149,6 +149,22 @@ requests there.
 
 ![The Codex panel in VS Code, docked to the right of the editor, with an empty Do anything prompt box](img/codex-vscode-15-codex-panel.png)
 
+### Choosing a permission mode
+
+The hand icon at the bottom left of the prompt box, next to **+**, shows the current
+permission mode. Click it to choose how Codex actions are approved:
+
+- **Ask for approval:** Codex reads and edits files in your workspace and runs commands
+  without asking. It asks before it accesses the internet or edits files outside the
+  workspace. This is the default.
+- **Approve for me:** Codex only asks about actions it detects as potentially unsafe.
+- **Full access:** Codex can access the internet and edit any file without asking. Use it
+  with caution.
+
+Even on **Ask for approval**, Codex changes files in your workspace without asking first.
+Commit your work with Git before each task so you can review and undo what it changed. See
+[Use Git as your undo button](rcp_tips_tricks.md#use-git-as-your-undo-button).
+
 ---
 
 ## What Codex can reach

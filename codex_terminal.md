@@ -171,6 +171,24 @@ From this session you can:
 - Run and debug code
 - Ask questions about your project
 
+### Choosing a permission mode
+
+Type `/permissions` to change how much Codex can do before checking with you:
+
+- **Ask for approval:** Codex reads and edits files in your working folder and runs commands
+  without asking. It asks before it accesses the internet or edits files outside that
+  folder. This is the default.
+- **Approve for me:** Codex only asks about actions it detects as potentially unsafe.
+- **Full Access:** Codex can edit files outside your working folder and access the internet
+  without asking. Use it with caution.
+
+Even on **Ask for approval**, Codex changes files in your working folder without asking
+first. Commit your work with Git before each task so you can review and undo what it changed.
+See [Use Git as your undo button](rcp_tips_tricks.md#use-git-as-your-undo-button).
+
+To see the current mode, along with the model, your remaining context, and your weekly usage
+limit, type `/status`.
+
 ---
 
 ## Installing other software

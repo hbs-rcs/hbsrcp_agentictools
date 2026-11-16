@@ -74,7 +74,7 @@ like to work:
 | Codex | **Codex CLI** launcher → Linux desktop → Terminal → `codex` | **VSCode** launcher with the Codex extension |
 | Best for | Terminal-native work, no-code or low-code work, long agentic runs | Editing files side by side with the agent, reviewing diffs |
 | Setup | Project owner enables the launcher | Project owner enables the launcher, then you install the extension yourself |
-| Signing in | Claude Code: your Claude account. Codex: the HBS ChatGPT workspace | Claude Code: your Claude account. Codex: the HBS ChatGPT workspace, via a device code |
+| Signing in | Claude Code: your Claude account in the HBS Claude enterprise workspace. Codex: the HBS ChatGPT workspace | Claude Code: your Claude account in the HBS Claude enterprise workspace. Codex: the HBS ChatGPT workspace, via a device code |
 
 Compute is billed to your RCP project by the hour, whichever tool and launcher you use. See
 [the setup guide](setup.md) for how to choose.

@@ -64,9 +64,10 @@ only runs in a trusted workspace, so click **Trust Workspace & Install**.
 
 ![A dialog asking Do you trust the authors of the files in this folder, with a Trust Workspace and Install button](img/codex-vscode-06-trust-workspace.png)
 
-Once installed, a panel opens on the right of the editor with **CHAT** and **CODEX** tabs.
+Once installed, a Codex icon appears at the top right of the editor, circled in red below.
+Click it to open the **CODEX** tab in the panel on the right.
 
-![VS Code with a new panel on the right showing CHAT and CODEX tabs, the CODEX tab still empty](img/codex-vscode-07-extension-installed.png)
+![The Codex extension page in VS Code with the new Codex icon at the top right of the editor circled in red](img/codex-vscode-07-extension-installed.png)
 
 > **⚠️ The extension does not survive a Terminate.** It persists if you **Stop** the session,
 > but a terminated session resets to a clean environment and you will reinstall it. See
@@ -74,82 +75,68 @@ Once installed, a panel opens on the right of the editor with **CHAT** and **COD
 
 ---
 
-## Step 4: Reload the window and choose an API key
+## Step 4: Choose a sign-in option
 
-The **CODEX** tab stays empty until you reload VS Code. Open the menu (☰) in the top-left,
-choose **Help → Show All Commands**, then type `Reload Window` and select **Developer: Reload
-Window**.
-
-After the reload, the **CODEX** tab shows the sign-in options. Click **Use API Key**.
+The **CODEX** tab shows the sign-in options. Click **More options**.
 
 ![The Codex panel showing Sign in with ChatGPT, Use API Key, and More options](img/codex-vscode-08-login-options.png)
 
+Three options are now listed. Click **Use device code**.
+
+![The Codex panel with More options expanded, showing Sign in with ChatGPT, Use API Key, and Use device code](img/codex-vscode-09-more-options.png)
+
 > **Why not Sign in with ChatGPT?** It does not work in this launcher. ChatGPT sign-in needs
 > to open a browser on the RCP machine itself, and the VSCode launcher is VS Code running in
-> your web browser, with no browser of its own on that machine. To use your HBS ChatGPT
-> account instead of an API key, use the [Codex CLI launcher](codex_terminal.md), which has a
-> desktop browser for signing in.
-
-A field appears asking for your OpenAI API key. If you already have one, skip to
-[Step 6](#step-6-paste-the-key-into-vs-code). Otherwise, click **Get API Key**.
-
-![The Codex panel with an Enter your OpenAI API key field and a Get API Key link](img/codex-vscode-09-get-api-key.png)
-
-VS Code asks whether to open `platform.openai.com/api-keys`. Click **Open**. The page opens
-in the browser on your own computer.
-
-![A dialog asking Do you want code-server to open the external website platform.openai.com/api-keys, with an Open button](img/codex-vscode-10-create-new-secret-key.png)
+> your web browser, with no browser of its own on that machine. The device code option avoids
+> this: you finish signing in on your own computer and type a short code to link the two.
 
 ---
 
-## Step 5: Create a key on the OpenAI platform
+## Step 5: Sign in with a device code
 
-Log in if prompted. On the **API keys** page, click **Create new secret key**.
+The panel now shows a **device code**, and VS Code asks whether to open
+`https://auth.openai.com/codex/device`. Click **Open**. The page opens in the browser on your
+own computer.
 
-![The OpenAI platform API keys page with a Create new secret key button](img/codex-vscode-11-create-secret-key.png)
+![A dialog asking Do you want code-server to open the external website auth.openai.com/codex/device, with an Open button, above a Codex panel showing a device code](img/codex-vscode-10-use-device-code.png)
 
-> **⚠️ Check whose account you are in.** A key created under a personal OpenAI account is
-> not covered by Harvard's agreements. See the
-> [AI use policy](README.md#ai-use-policy) before using Codex with project data.
+> **💡 Tip:** If the page does not open, click **Copy** in the dialog and paste the address
+> into a new browser tab, or click **Open browser** in the Codex panel.
 
-Fill in the form:
+Choose the account to continue with. Use your **HBS** account so that Codex is covered by
+Harvard's agreements. A personal account is not. See the
+[AI use policy](README.md#ai-use-policy) before using Codex with project data.
 
-1. **Owned by:** leave it on **You**.
-2. **Name:** give the key a name you will recognize.
-3. **Project:** choose the OpenAI project the key should belong to. If you have no other
-   projects, leave it on **Default project**.
-4. **Expiration:** choose how long the key lasts. A short expiration limits the damage if
-   the key leaks. Avoid **Never**. Then click **Create secret key**.
+![The OpenAI Welcome back page asking you to choose an account to continue to Codex](img/codex-vscode-11-external-website.png)
 
-   ![The Create new secret key form with the Create secret key button](img/codex-vscode-12-create-key-set-permissions.png)
+If asked to confirm that you want to sign in to Codex with this account, click **Continue**.
 
-OpenAI shows the key once. Click **Copy**, then **Done**. If you want to reuse the key, for
-example after you Terminate a session, save it in a password manager. If you lose it, you can
-create a new one.
+![The OpenAI consent page for Codex showing the signed-in account, with Cancel and Continue buttons](img/codex-vscode-12-email-authentication.png)
 
-![The Save your key dialog, with the key blacked out and a Copy button](img/codex-vscode-13-save-key.png)
+The next page asks for a 9-character code.
 
-> **🔒 Treat this key like a password.** Anyone who has it can use your OpenAI account. Do
-> not paste it into a shared document, a ticket, a chat, or a
-> screenshot. If it leaks, delete it on the API keys page and create a new one.
+![The Use your device code to grant access to Codex CLI page with nine empty boxes for the code](img/codex-vscode-13-device-code.png)
 
----
+Return to the **CODEX** tab in RCP and click the copy icon next to the **device code**.
 
-## Step 6: Paste the key into VS Code
+![The Codex panel showing a device code with a copy icon and an Open browser button](img/codex-vscode-14-copy-device-code.png)
 
-Return to the **CODEX** tab in RCP, paste the key into **Enter your OpenAI API key**, and
-click **OK**.
+Switch back to the browser tab and paste the code into the boxes. Then click **Continue**.
 
-![The Codex panel with an API key pasted into the entry field and an OK button](img/codex-vscode-14-paste-key.png)
+![The device code page with the code entered in the nine boxes and a Continue button](img/codex-vscode-15-paste-device-code.png)
+
+> **🔒 Never share a device code.** The page warns that device codes are a common phishing
+> target. Enter a code only if you started this sign-in yourself, and close the tab if you
+> arrived there from a link someone sent you.
 
 ---
 
-## Step 7: Start using Codex
+## Step 6: Start using Codex
 
 Codex is now signed in. The panel shows a **Do anything** prompt box at the bottom. Type
 requests there.
 
-![The Codex panel in VS Code, docked to the right of the editor, with an empty Do anything prompt box](img/codex-vscode-15-codex-panel.png)
+![The Codex panel in VS Code, docked to the right of the editor, with an empty Do anything prompt box](img/codex-vscode-16-codex-panel.png)
 
 ### Choosing a permission mode
 

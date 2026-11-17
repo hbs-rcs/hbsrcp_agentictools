@@ -66,21 +66,25 @@ or email [ithelp@hbs.edu](mailto:ithelp@hbs.edu).
 
 ### Claude Code
 
-| Account type | How you log in | Data handling |
-|---|---|---|
-| **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | Covered by Harvard's agreement with Anthropic |
-| **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | Not covered by Harvard's agreement with Anthropic. Keep restricted data out |
-| **Anthropic Console (API key)** | `Anthropic Console` | Depends on whose Console account. Check before using with project data. |
+How you sign in, by launcher:
+
+| Account type | ClaudeCode launcher | VS Code launcher | Data handling |
+|---|---|---|---|
+| **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | `Claude.ai Subscription` → HBS SSO | Covered by Harvard's agreement with Anthropic |
+| **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | `Claude.ai Subscription` → your own credentials | Not covered by Harvard's agreement with Anthropic. Keep restricted data out |
+| **Anthropic Console (API key)** | `Anthropic Console` | `Anthropic Console` | Depends on whose Console account. Check before using with project data. |
 
 If you are not on an HBS enterprise account, **do not share confidential, sensitive, or
 restricted information** with Claude Code.
 
 ### Codex
 
-| Account type | How you sign in | Data handling |
-|---|---|---|
-| **HBS ChatGPT workspace** | Codex CLI launcher: `Sign in with ChatGPT` → HarvardKey → `hbs-chatgpt-edu`<br>VS Code launcher: `More options` → `Use device code` → HBS account | Covered by Harvard's agreement with OpenAI |
-| **Personal ChatGPT account** | Codex CLI launcher: `Sign in with ChatGPT` → your own credentials<br>VS Code launcher: `More options` → `Use device code` → your own credentials | Not covered by Harvard's agreement with OpenAI. Keep restricted data out |
+How you sign in, by launcher:
+
+| Account type | Codex CLI launcher | VS Code launcher | Data handling |
+|---|---|---|---|
+| **HBS ChatGPT workspace** | `Sign in with ChatGPT` → HarvardKey → `hbs-chatgpt-edu` | `More options` → `Use device code` → HBS account | Covered by Harvard's agreement with OpenAI |
+| **Personal ChatGPT account** | `Sign in with ChatGPT` → your own credentials | `More options` → `Use device code` → your own credentials | Not covered by Harvard's agreement with OpenAI. Keep restricted data out |
 
 `Sign in with ChatGPT` only works in the Codex CLI launcher. The VS Code launcher has no
 browser on the RCP machine to complete that sign-in, so Codex there uses a device code

@@ -44,6 +44,13 @@ protection, so keep restricted data out of it.
 OpenAI, and others accessed through a Harvard account. Use them rather than a personal
 account whenever your data classification is uncertain.
 
+> **Example:** You collected survey responses for a paper that is not yet published, and you
+> want Claude Code or Codex to help clean them. That data is at least Level 2, or Level 3 if
+> it asks about sensitive topics like salary. Working on it with your HBS account is fine.
+> Working on it with a personal Claude or ChatGPT account is not, even for routine cleaning. If the files also held Social Security numbers or health records,
+> they would be Level 4, beyond what Harvard's AI tools are vetted for. Remove those fields
+> first, or ask [research@hbs.edu](mailto:research@hbs.edu) before you start.
+
 See [Cost, billing, and data handling](cost_and_data.md) for the full treatment.
 
 ---

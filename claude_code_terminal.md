@@ -102,8 +102,6 @@ In the browser:
 
 2. **Log in through HBS.** You are sent to the HBS login page. Sign in with **HarvardKey**.
 
-   ![The Harvard Business School login page, with username and password fields and a HarvardKey option](img/cc-08-harvard-key.png)
-
 3. **Authorize Claude Code.** Claude asks you to let Claude Code connect to your Claude
    account. Click **Authorize**.
 

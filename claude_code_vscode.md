@@ -14,7 +14,7 @@ proposes appears in the editor as a before-and-after you accept or reject.
 
 ---
 
-## Step 1 — Launch a VS Code session
+## Step 1: Launch a VS Code session
 
 > **⚠️ Important:** Please ensure that the project owner has
 > [enabled the VS Code launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
@@ -31,14 +31,14 @@ Select it, give the session a name, and pick a configuration.
 ![The Create a session dialog with a session name and the configuration dropdown open](img/vscode-02-create-session.png)
 
 > **💰 The configuration you pick sets your hourly RCP cost.** The dropdown shows the
-> hourly rate next to each option — from roughly \$0.09/h for `General-Purpose-t2.large` up
+> hourly rate next to each option, from roughly \$0.09/h for `General-Purpose-t2.large` up
 > to about \$12.70/h for `r7i.48xlarge`. **Claude Code itself does not need a large or GPU
 > node.** Unless your actual analysis requires one, a general-purpose configuration is the
 > right choice.
 
 ---
 
-## Step 2 — Connect to your session
+## Step 2: Connect to your session
 
 Once the session is **Active**, click **Connect**.
 
@@ -49,7 +49,7 @@ Once the session is **Active**, click **Connect**.
 
 ---
 
-## Step 3 — Install the Claude Code extension
+## Step 3: Install the Claude Code extension
 
 In VS Code, open the **Extensions** panel and search for `claude`. Select **Claude Code for
 VS Code** by **Anthropic** and click **Install**.
@@ -70,7 +70,7 @@ in the left activity bar.
 
 ---
 
-## Step 4 — Start logging in
+## Step 4: Start logging in
 
 Click the Claude starburst icon. The panel opens and asks how you want to log in.
 
@@ -83,7 +83,7 @@ Console account.
 
 ---
 
-## Step 5 — Cancel the browser popup
+## Step 5: Cancel the browser popup
 
 VS Code will offer to open an external website. **Click Cancel.**
 
@@ -91,23 +91,23 @@ VS Code will offer to open an external website. **Click Cancel.**
 
 > **Why cancel?** `code-server` is running on a remote RCP machine that has no browser of its
 > own. Letting it try to "open" the URL there does nothing useful. You need that URL in the
-> browser on *your* computer instead — which is the next step.
+> browser on *your* computer instead, which is the next step.
 
 ---
 
-## Step 6 — Copy the authorization URL
+## Step 6: Copy the authorization URL
 
 After cancelling, the panel shows a **Continue in browser** screen with the URL in a text
 field and a copy button beside it.
 
 ![The Continue in browser screen showing the authorization URL, a copy button, and a field to paste an authorization code](img/vscode-08-continue-in-browser.png)
 
-Click the copy button to copy the full URL. **Leave this panel open** — you will come back to
+Click the copy button to copy the full URL. **Leave this panel open.** You will come back to
 the code field at the bottom.
 
 ---
 
-## Step 7 — Authorize in your own browser
+## Step 7: Authorize in your own browser
 
 Paste the URL into a new tab in the browser **on your local machine** and log in with your
 Claude credentials. You will see the authorization screen:
@@ -127,7 +127,7 @@ Click **Copy code**.
 
 ---
 
-## Step 8 — Paste the code back into VS Code
+## Step 8: Paste the code back into VS Code
 
 Return to the Claude Code panel in RCP and paste the code into the **Or, paste your
 authorization code manually** field, then click **Continue**.
@@ -136,7 +136,7 @@ authorization code manually** field, then click **Continue**.
 
 ---
 
-## Step 9 — Start using Claude Code
+## Step 9: Start using Claude Code
 
 Claude Code is now authenticated. The panel shows the model in use and a prompt box.
 
@@ -168,7 +168,7 @@ before your first task.
 ## What Claude can reach
 
 Claude Code works from the folder that is open in VS Code. That folder, and everything below
-it, is what Claude can read and change — anything outside it is out of reach.
+it, is what Claude can read and change. Anything outside it is out of reach.
 
 To point Claude somewhere else, use **File → Open Folder** and choose the directory you want
 to work in. The Claude panel picks up the new folder along with the rest of the editor.
@@ -177,8 +177,8 @@ to work in. The Claude panel picks up the new folder along with the rest of the 
 
 ## Where to go next
 
-- **[Tips, patterns, and instruction files](rcp_tips_tricks.md)** — getting good results efficiently
-- **[Cost, billing, and data handling](cost_and_data.md)** — the two-meter problem
+- **[Tips, patterns, and instruction files](rcp_tips_tricks.md)**: getting good results efficiently
+- **[Cost, billing, and data handling](cost_and_data.md)**: the two-meter problem
 - **[Claude Code in VS Code documentation](https://code.claude.com/docs/en/vs-code)**:
   Anthropic's own guide to using the extension
 

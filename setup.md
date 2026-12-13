@@ -132,7 +132,7 @@ This catches everyone once.
 | Action | What happens to your environment |
 |---|---|
 | **Stop** | Session pauses. Installed software, config, and files you created **persist**. |
-| **Terminate** | Session is destroyed. The environment **resets** — installs and customizations are gone. |
+| **Terminate** | Session is destroyed. The environment **resets**, and installs and customizations are gone. |
 
 Anything you install inside a session (R, extra Python packages, VS Code extensions) survives
 a **Stop** but not a **Terminate**. Work you care about belongs in

@@ -79,7 +79,8 @@ The same things drive usage up for both tools:
 - **Check your usage.** Run `/usage` in Claude Code or `/status` in Codex. In Claude Code,
   `/usage` shows how much of your current session and weekly limits you have used, and when
   each resets. Its session cost figure is meant for API users and is not a charge to your
-  Claude subscription.
+  Claude subscription. In Codex, `/status` shows how much of your 5-hour and weekly limits
+  you have left, and when each resets.
 - **Start fresh between unrelated tasks.** Run `/clear` in Claude Code or `/new` in Codex.
   This is the single biggest lever, because it drops the history you would otherwise re-send
   every turn.

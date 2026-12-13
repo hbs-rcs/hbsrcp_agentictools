@@ -150,14 +150,38 @@ From this session you can:
 - Run and debug code
 - Ask questions about your project
 
-### Permission modes
+### Changing the model
 
-The line below the prompt shows the current permission mode, which sets how much Claude Code
-does before checking with you. In **auto mode**, the default, Claude checks each action for
-risk, runs the ones it assesses as lower-risk, and blocks the rest. Press **Shift+Tab** to
-switch modes. See Anthropic's
-[permission modes guide](https://code.claude.com/docs/en/permission-modes) for what each one
-does.
+The start screen shows the current model (*Opus 5.5* in the screenshot above). Type `/model`
+to choose a different model or effort level, which is how much work Claude puts into each
+response. Larger models and higher effort both use more tokens.
+
+### Choosing a permission mode
+
+The line below the prompt shows the current permission mode (*auto mode on* in the
+screenshot above). Press **Shift+Tab** to cycle through the modes and change how much Claude
+can do before checking with you:
+
+- **Manual:** Claude checks with you before it edits a file or runs a command, and
+  nothing happens until you approve it.
+- **Accept edits:** Claude changes files in your working folder without asking, but still
+  waits for your approval before it runs commands.
+- **Auto:** Claude edits files and runs commands without pausing for approval. It is not
+  unchecked: a second AI model reviews each action before it runs and blocks risky ones, but
+  that review does not replace your own.
+- **Plan:** Claude can look but not change anything. It reads files to understand your
+  project, then proposes a plan for you to approve before it makes any changes.
+
+For the full details of each mode, see Anthropic's
+[permission modes documentation](https://code.claude.com/docs/en/permission-modes).
+
+If you are new to Claude Code, switch to **Manual** or **Plan** before your first task, since
+sessions start in Auto. Move to the more automatic modes once you have seen how it handles
+your project.
+
+> **A mode you won't see.** [Anthropic's documentation](https://code.claude.com/docs/en/permission-modes)
+> describes a *Bypass permissions* mode that turns off every permission check. It is disabled
+> on Harvard's deployment, so Shift+Tab does not reach it.
 
 Whatever the mode, commit your work with Git before each task so you can review and undo what
 Claude Code changed. See

@@ -103,19 +103,10 @@ The same things drive usage up for both tools:
 
 This determines what you may put into a session.
 
-**Claude Code**
-
-| Account | Data handling |
-|---|---|
-| **HBS Claude enterprise** | Covered by Harvard's agreement with Anthropic, which prohibits training on your data. Approved for data up to Level 3. |
-| **Personal Claude Pro / Max** | Not covered by Harvard's agreement with Anthropic. **Do not use with unpublished research or confidential data.** |
-
-**Codex**
-
-| Account | Data handling |
-|---|---|
-| **HBS ChatGPT workspace** | Covered by Harvard's agreement with OpenAI, which prohibits training on your data. Approved for data up to Level 3. |
-| **Personal ChatGPT account** | Not covered by Harvard's agreement with OpenAI. **Do not use with unpublished research or confidential data.** |
+| Account | Claude Code | Codex | Data handling |
+|---|---|---|---|
+| **HBS** | HBS Claude enterprise | HBS ChatGPT workspace | Covered by Harvard's agreements with Anthropic and OpenAI, which prohibit training on your data. Approved for data up to Level 3. |
+| **Personal** | Personal Claude Pro / Max | Personal ChatGPT account | Not covered by Harvard's agreements. **Do not use with unpublished research or confidential data.** |
 
 ### Harvard policy
 

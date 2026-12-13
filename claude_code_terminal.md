@@ -116,8 +116,6 @@ In the browser:
 4. The browser shows **You're all set up for Claude Code**. Close the tab and return to the
    Terminal.
 
-   ![The platform.claude.com page reading Build something great, You're all set up for Claude Code](img/cc-10-signed-in-claude.png)
-
 ---
 
 ## Step 5: Finish setup in the Terminal

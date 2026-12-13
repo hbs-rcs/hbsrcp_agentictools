@@ -91,21 +91,6 @@ One paragraph: the research question, the method, the current stage.
 That last section matters. Both tools follow explicit prohibitions well, and writing them
 down once is cheaper than catching a mistake later.
 
-### Global instruction files
-
-Instructions that apply across every project go in a global file: `~/.claude/CLAUDE.md` for
-Claude Code, or `~/.codex/AGENTS.md` for Codex. On RCP this is a good place for things about
-the *platform* rather than the project:
-
-```markdown
-- This is the HBS Research Computing Platform. Project storage is under /studies/.
-- Don't install system packages without asking; the environment resets on Terminate.
-```
-
-> **⚠️ RCP-specific:** Global instruction files live in the session's home directory, which
-> is wiped on **Terminate**. Keep the real copy in your project space and symlink it, or
-> accept that you will rewrite it.
-
 ---
 
 ## Managing context

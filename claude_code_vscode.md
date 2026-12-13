@@ -140,10 +140,9 @@ authorization code manually** field, then click **Continue**.
 
 Claude Code is now authenticated. The panel shows the model in use and a prompt box.
 
-![The Claude Code panel in VS Code, docked to the right of the editor, showing the model selector and the Ask Claude to edit prompt box](img/vscode-12-claude-panel.png)
+![The Claude Code panel in VS Code, docked to the right of the editor, showing a notice that Auto is the default permission mode, the Opus 5.5 Medium model pill, and the Auto mode indicator](img/vscode-12-claude-panel.png)
 
-If you'd rather work in a terminal, the panel notes you can switch to the terminal experience
-in Settings, or just run `claude` in VS Code's integrated terminal.
+If you'd rather work in a terminal, run `claude` in VS Code's integrated terminal.
 
 ### Changing the model
 

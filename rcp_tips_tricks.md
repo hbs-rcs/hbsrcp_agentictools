@@ -114,10 +114,10 @@ Both tools have a finite context window. As a conversation grows, it fills with 
 contents and tool output, and two things happen: responses get worse, and each turn uses
 more because the whole history is re-sent.
 
-**Watch for it.** Claude Code shows context usage as you approach the limit. In Codex, type
-`/statusline`, select **context-remaining**, press **Space** to turn it on, and press
-**Enter** to save. The line below the prompt then shows how much context is left, for
-example *Context 100% left*.
+**Watch for it.** In Claude Code, type `/context` to see how much of the context window is in
+use. It also warns you as you approach the limit. In Codex, type `/statusline`, select
+**context-remaining**, press **Space** to turn it on, and press **Enter** to save. The line
+below the prompt then shows how much context is left, for example *Context 100% left*.
 
 **Fix it with:**
 

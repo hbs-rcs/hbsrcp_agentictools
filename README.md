@@ -78,8 +78,8 @@ like to work:
 
 | | **Terminal launcher** | **VS Code launcher** |
 |---|---|---|
-| Claude Code | **ClaudeCode** launcher → Linux desktop → Terminal → `claude` | **VSCode** launcher with the Claude Code extension |
-| Codex | **Codex CLI** launcher → Linux desktop → Terminal → `codex` | **VSCode** launcher with the Codex extension |
+| Claude Code | **ClaudeCode** launcher → Terminal → `claude` | **VSCode** launcher with the Claude Code extension |
+| Codex | **Codex CLI** launcher → Terminal → `codex` | **VSCode** launcher with the Codex extension |
 | Best for | Terminal-native work, no-code or low-code work, long agentic runs | Editing files side by side with the agent, reviewing diffs |
 | Setup | Project owner enables the launcher | Project owner enables the launcher, then you install the extension yourself |
 | Signing in | Claude Code: the HBS Claude enterprise workspace. Codex: the HBS ChatGPT workspace | Claude Code: the HBS Claude enterprise workspace. Codex: the HBS ChatGPT workspace, via a device code |

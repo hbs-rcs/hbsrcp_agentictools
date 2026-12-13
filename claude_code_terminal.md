@@ -1,120 +1,179 @@
 # Claude Code launcher (Terminal)
 
-*Authors: Liz Kernan and Melissa Velez*
-
 [Claude Code](https://code.claude.com/docs/en/overview) is Anthropic's command-line AI coding
 assistant. On the HBS Research Computing Platform (RCP), the **ClaudeCode** launcher gives
 you a Linux desktop where Claude Code runs from a Terminal window.
 
-This guide walks through finding the launcher, opening a Terminal, and starting a session.
+This guide walks through finding the launcher, signing in with your HBS Claude account, and
+starting a session.
 
 > Prefer working in an editor? See [Claude Code in VS Code](claude_code_vscode.md) instead.
 > New to all of this? Start with [Setup](setup.md).
 
 > **⚠️ Claude Code usage is billed separately to your HBS or personal Claude account.**
-> Usage is metered by **tokens** — the units of text Claude reads and writes — and costs add
-> up quickly on long sessions, large codebases, or big files. Please review
-> [Cost, billing, and data handling](cost_and_data.md) before starting long or repeated
-> sessions.
+> Usage is metered by **tokens**, the units of text Claude reads and writes, and costs add up
+> quickly on long sessions, large codebases, or big files. Your RCP compute is billed
+> separately, by the hour. Please review [Cost, billing, and data handling](cost_and_data.md)
+> before starting long or repeated sessions.
 
 ---
 
 ## Why run Claude Code here?
 
-Claude Code runs entirely within your project space. If it does something unintended —
-overwrites a file, runs a bad script — the damage is contained to that environment rather
-than your local machine or personal filesystem. Claude Code can only read and write within
-that space, which also reduces the risk of data reaching unintended destinations.
+Claude Code runs entirely within your RCP session. If it does something unintended, such as
+overwriting a file or running a bad script, the damage is contained to that environment
+rather than your local machine or personal filesystem.
 
 ---
 
-## Step 1 — Find Claude Code on the RCP
+## Step 1: Find Claude Code on the RCP
 
 > **⚠️ Prerequisite:** The project owner must have
 > [enabled the ClaudeCode launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
-> Creating a new Claude Code session takes about **10 minutes** to provision. Starting a
-> session you previously **stopped** is much faster.
+> Creating a new session takes about **10 minutes** to provision. Starting a session you
+> previously **stopped** is much faster.
 
 Inside RCP, go to the **Workbench** tab and look for the **ClaudeCode** launcher among the
 available software options.
 
-<img width="734" alt="The RCP Workbench launcher list, with the ClaudeCode launcher among the options" src="https://github.com/user-attachments/assets/024e7dde-6ed4-4690-b803-734680da968a" />
+![The RCP Workbench launcher list, with ClaudeCode among twelve launchers](img/cc-01-launcher-list.png)
 
-Select **ClaudeCode** and launch a new session as you would for any other RCP launcher.
+Select **ClaudeCode**, give the session a name, and pick a configuration.
 
-*There are currently two configurations in this launcher: `t3.xlarge` at about \$0.17/h and
-`t3.2xlarge` at about \$0.33/h.*
+![The Create a session dialog for ClaudeCode with the configuration dropdown open, showing t3.2xlarge and t3.xlarge](img/cc-02-create-session.png)
 
----
+*There are currently two configurations for this launcher:*
 
-## Step 2 — Connect to your session
+- *`t3.xlarge`: 4 vCPUs, 16 GB of RAM, and 80 GB of storage, at about \$0.17/h*
+- *`t3.2xlarge`: 8 vCPUs, 32 GB of RAM, and 80 GB of storage, at about \$0.33/h*
 
-Once your session has started, click **Connect**.
+*Claude Code itself runs well on `t3.xlarge`. Choose the larger one only if your own analysis
+needs the extra memory.*
 
-<img width="630" alt="An RCP session tile showing status Active and a Connect button" src="https://github.com/user-attachments/assets/f9b40ac7-f793-459c-bfad-c1af41c0b49d" />
-
-> **💡 Tip:** Keep an eye on the **Cost to Date** field on the session tile. That figure is
-> your **RCP compute** cost. It is *separate* from Claude Code's token usage, which is billed
-> to your Claude account. Two meters, two bills.
-
----
-
-## Step 3 — Open a Terminal window
-
-Claude Code runs inside a Linux desktop environment. To open a Terminal:
-
-1. Click the **pill-shaped button** in the top-left corner of the desktop.
-
-   <img width="900" alt="The Linux desktop with the application menu button highlighted in the top-left corner" src="https://github.com/user-attachments/assets/4b9e01d3-3c92-4431-ad2a-2eaaee559ac4" />
-
-2. In the dock at the bottom of the screen, click the **grid of dots** to show all
-   applications.
-
-3. Find and click **Terminal**.
-
-   <img width="600" alt="The application grid with the Terminal icon" src="https://github.com/user-attachments/assets/13811b66-9f1f-4756-899f-6cb868deb64c" />
+> **💡 Connect promptly.** Once the session starts, you need to connect to keep it running.
+> If no connection occurs, the session stops automatically after 10 minutes to avoid
+> unnecessary costs.
 
 ---
 
-## Step 4 — Launch Claude Code
+## Step 2: Connect to your session
 
-Claude Code takes the directory you launch it from as its working directory, and that scopes
-what it can see and change. Once you are in the directory you want to work in, start Claude
-Code:
+Once your session is **Active**, click **Connect**.
 
-```bash
-claude
-```
+![An RCP session tile for ClaudeCode showing status Active, the t3.xlarge configuration, Cost to Date, and a Connect button](img/cc-03-connect.png)
 
-<img width="900" alt="A Terminal window with the claude command entered" src="https://github.com/user-attachments/assets/961b501e-8653-41f6-8f8b-61fa324d0b01" />
-
-> **💡 First run.** The first time you run `claude`, you will be asked to pick a text color
-> preference and then how you want to log in. Most users select **option 1** (Claude.ai
-> subscription) for an HBS or personal subscription. This opens a browser where you log in,
-> then paste a token back into the Terminal if prompted.
+> **💡 Tip:** **Cost to Date** on the session tile is your RCP compute cost only. Claude Code
+> usage is billed to your Claude account and does not appear here.
 
 ---
 
-## Step 5 — Start using Claude Code
+## Step 3: Claude Code opens on the desktop
 
-Claude Code starts up and displays a welcome screen with the model name, your account, and
-the working directory. Type requests directly at the prompt.
+The Linux desktop opens with Claude Code already running in a Terminal window. It asks you
+to choose a text style. Pick one and press **Enter**.
 
-<img width="900" alt="The Claude Code welcome screen showing model, account, and working directory" src="https://github.com/user-attachments/assets/51875e94-e488-491b-934e-7a95823845c0" />
+![The Linux desktop with a Claude Code icon and a Terminal window showing Welcome to Claude Code and a list of text styles, with Dark mode selected](img/cc-04-desktop.png)
+
+> **💡 Closed the window?** Double-click the **Claude Code** icon on the desktop to open it
+> again.
+
+---
+
+## Step 4: Sign in with your HBS Claude account
+
+Claude Code then asks how you want to sign in. Choose **1. Claude account with
+subscription** and press **Enter**.
+
+![The Claude Code login screen with Claude account with subscription selected, above Anthropic Console account and 3rd-party platform](img/cc-05-login.png)
+
+Claude Code then shows a sign-in link. Click it, and it opens in Firefox on the RCP desktop.
+
+![The Claude Code terminal showing a long claude.com sign-in link and a Paste code here if prompted line](img/cc-06-browser-link-press.png)
+
+> **💡 No code to paste.** The terminal says *Paste code here if prompted*. You won't be
+> prompted: the browser runs on the same RCP desktop, so Claude Code picks up the sign-in on
+> its own.
+
+In the browser:
+
+1. **Enter your HBS email address** and click **Continue with SSO**.
+
+   ![The Claude Log in page with an hbs.edu email address entered, above the Continue with email and Continue with SSO buttons](img/cc-07-put-hbs-email.png)
+
+2. **Log in through HBS.** You are sent to the HBS login page. Sign in with **HarvardKey**.
+
+   ![The Harvard Business School login page, with username and password fields and a HarvardKey option](img/cc-08-harvard-key.png)
+
+3. **Authorize Claude Code.** Claude asks you to let Claude Code connect to your Claude
+   account. Click **Authorize**.
+
+   ![The Claude Code would like to connect to your Claude chat account page, listing what the account will be used for, with an Authorize button](img/cc-09-authorize.png)
+
+   > **⚠️ Use your HBS account.** Signing in with your HBS account keeps your work under
+   > Harvard's agreement with Anthropic rather than a personal one. See the
+   > [AI use policy](README.md#ai-use-policy) for what that means for your data.
+
+4. The browser shows **You're all set up for Claude Code**. Close the tab and return to the
+   Terminal.
+
+   ![The platform.claude.com page reading Build something great, You're all set up for Claude Code](img/cc-10-signed-in-claude.png)
+
+---
+
+## Step 5: Finish setup in the Terminal
+
+Back in the Terminal, Claude Code confirms which account you are logged in as. Check that it
+is your `@hbs.edu` address, then press **Enter**.
+
+![The Claude Code terminal reading Logged in as an hbs.edu address, Login successful, Press Enter to continue](img/cc-11-back-to-terminal.png)
+
+Claude Code shows two security notes. Read them and press **Enter**.
+
+![The Claude Code Security notes screen: Claude can make mistakes, and only use it with code you trust because of prompt injection risks](img/cc-12-security-notes.png)
+
+Claude Code then asks whether to trust the folder it was started in, `/home/ec2-user`.
+Choose **Yes, I trust this folder** and press **Enter**.
+
+![The Accessing workspace prompt for /home/ec2-user, with Yes, I trust this folder selected](img/cc-13-access-workspace.png)
+
+> **⚠️ Only trust folders whose contents you trust.** Trusting a folder lets Claude Code read,
+> edit, and run files there. Claude Code remembers your choice for that folder.
+
+---
+
+## Step 6: Start using Claude Code
+
+Claude Code starts up and shows its version, the model, your account type, and the folder it
+is working in. Type requests at the prompt.
+
+![The Claude Code start screen showing Opus 5.5, Claude Enterprise, and /home/ec2-user, with a note that auto mode is the default permission mode](img/cc-14-start-using.png)
 
 From this session you can:
 
-- Read, write, and edit files in your project space
+- Read, write, and edit files in your working folder
 - Run and debug code
 - Ask questions about your project
+
+### Permission modes
+
+The line below the prompt shows the current permission mode, which sets how much Claude Code
+does before checking with you. In **auto mode**, the default, Claude checks each action for
+risk, runs the ones it assesses as lower-risk, and blocks the rest. Press **Shift+Tab** to
+switch modes. See Anthropic's
+[permission modes guide](https://code.claude.com/docs/en/permission-modes) for what each one
+does.
+
+Whatever the mode, commit your work with Git before each task so you can review and undo what
+Claude Code changed. See
+[Use Git as your undo button](rcp_tips_tricks.md#use-git-as-your-undo-button).
 
 ---
 
 ## Installing other software
 
-**The ClaudeCode launcher has Python installed by default.** You can install other software
-— R, additional Python packages, command-line tools — by asking Claude Code to install it for
-you, or by installing it yourself in the Terminal.
+**The ClaudeCode launcher has Python installed by default.** You can install other software,
+such as R, Python packages, or command-line tools, by asking Claude Code to install it for
+you or by installing it yourself in the Terminal.
 
 > **⚠️ Stop, don't Terminate.** Everything you customize and install persists across sessions
 > **only if you Stop** your session. **Terminating** resets the environment and removes your
@@ -127,9 +186,11 @@ under version control.
 
 ## Where to go next
 
-- **[Tips, patterns, and instruction files](rcp_tips_tricks.md)** — how to get good results without
-  burning tokens
-- **[Cost, billing, and data handling](cost_and_data.md)** — the two-meter problem, in detail
+- **[Tips, patterns, and instruction files](rcp_tips_tricks.md)**: how to get good results
+  without burning tokens
+- **[Cost, billing, and data handling](cost_and_data.md)**: the two-meter problem, in detail
+- **[Claude Code documentation](https://code.claude.com/docs/en/overview)**: Anthropic's own
+  guide to commands, settings, and permissions
 
 ---
 

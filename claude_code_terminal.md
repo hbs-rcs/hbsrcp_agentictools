@@ -33,7 +33,7 @@ that space, which also reduces the risk of data reaching unintended destinations
 > **⚠️ Prerequisite:** The project owner must have
 > [enabled the ClaudeCode launcher](setup.md#2-your-project-owner-must-enable-the-launcher).
 > Creating a new Claude Code session takes about **10 minutes** to provision. Starting a
-> session you previously **Stopped** is much faster.
+> session you previously **stopped** is much faster.
 
 Inside RCP, go to the **Workbench** tab and look for the **ClaudeCode** launcher among the
 available software options.

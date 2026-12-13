@@ -162,15 +162,15 @@ The line below the prompt shows the current permission mode (*auto mode on* in t
 screenshot above). Press **Shift+Tab** to cycle through the modes and change how much Claude
 can do before checking with you:
 
-- **Manual:** Claude checks with you before it edits a file or runs a command, and
+- **Manual:** Claude checks with you before it edits a file and before most commands, and
   nothing happens until you approve it.
-- **Accept edits:** Claude changes files in your working folder without asking, but still
-  waits for your approval before it runs commands.
-- **Auto:** Claude edits files and runs commands without pausing for approval. It is not
-  unchecked: a second AI model reviews each action before it runs and blocks risky ones, but
-  that review does not replace your own.
+- **Accept edits:** Claude edits and deletes files in your working folder without asking,
+  but still waits for your approval before most commands.
 - **Plan:** Claude can look but not change anything. It reads files to understand your
   project, then proposes a plan for you to approve before it makes any changes.
+- **Auto:** Claude runs what it judges lower-risk, blocks the rest, and rarely asks. A
+  second AI model reviews each action before it runs and blocks risky ones, but that review
+  does not replace your own.
 
 For the full details of each mode, see Anthropic's
 [permission modes documentation](https://code.claude.com/docs/en/permission-modes).

@@ -85,8 +85,9 @@ The same things drive usage up for both tools:
 - **Start fresh between unrelated tasks.** Run `/clear` in Claude Code or `/new` in Codex.
   This is the single biggest lever, because it drops the history you would otherwise re-send
   every turn.
-- **Run `/compact`** when you need continuity but the history has grown. It works in both
-  tools.
+- **Summarize long conversations.** If you are partway through a task and want to keep going,
+  run `/compact` in Claude Code or Codex. It replaces the conversation so far with a short
+  summary, so the agent keeps the key details but re-sends much less each turn.
 - **Point at paths, don't paste contents.** `"read src/clean.R"` uses less than pasting the
   file, and the agent can read only the parts it needs.
 - **Be specific.** A focused question uses less than an open-ended one and gets a better

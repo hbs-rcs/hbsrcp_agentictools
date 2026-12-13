@@ -173,7 +173,8 @@ it is code that runs cleanly and produces a wrong number. Guard against it:
 - Spot-check a few records by hand against the source.
 - Ask the agent to explain what a transformation does, then verify that against the data.
 
-An LLM will write a confident `left_join` that silently duplicates rows. Only you will notice.
+An agent will quietly drop every row with a missing value before computing an average, without
+telling you. The code runs cleanly. Only you will notice.
 
 ---
 

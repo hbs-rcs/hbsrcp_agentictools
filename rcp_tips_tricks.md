@@ -269,8 +269,8 @@ whether or not an AI wrote it.
 **Terminate**. Anything durable belongs in `/studies/<yourprojectspacename>`.
 
 **Two meters are running.** RCP bills your project for compute by the hour, while Claude Code
-and Codex usage go to your Claude or ChatGPT account. Idle sessions cost RCP money even when
-the agent is doing nothing. See [Cost, billing, and data handling](cost_and_data.md).
+and Codex usage count against your Claude or ChatGPT plan's limits. Idle sessions cost RCP
+money even when the agent is doing nothing. See [Cost, billing, and data handling](cost_and_data.md).
 
 **Don't pay for a node you aren't using.** Neither tool needs a GPU or a large machine. Pick a
 general-purpose configuration unless your analysis specifically requires more.

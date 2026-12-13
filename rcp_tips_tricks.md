@@ -30,7 +30,7 @@ on day one:
 |---|---|---|
 | Start a new conversation with a clear context | `/clear` | `/new` |
 | Summarize the conversation so far to free up context | `/compact` | `/compact` |
-| Check usage | `/cost` | `/status` |
+| Check usage | `/usage` | `/status` |
 | Generate a starting instruction file | `/init` (creates `CLAUDE.md`) | `/init` (creates `AGENTS.md`) |
 | Switch models and reasoning effort | `/model` | `/model` |
 | Change what the agent may do without asking | `/config` (permission mode) | `/permissions` |

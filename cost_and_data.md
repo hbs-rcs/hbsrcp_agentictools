@@ -13,7 +13,7 @@ When you run Claude Code or Codex on RCP, two independent meters are running:
 | Meter | What it charges for | Who bills you | Where you see it |
 |---|---|---|---|
 | **RCP compute** | The session's CPU/GPU/storage, per hour | HBS, to your project | **Cost to Date** on the session tile |
-| **Claude Code usage** | Tokens: text Claude reads and writes | Anthropic, to your Claude account | `/cost` in Claude Code; your Claude account |
+| **Claude Code usage** | Tokens: text Claude reads and writes | Anthropic, to your Claude account | `/usage` in Claude Code; your Claude account |
 | **Codex usage** | Text Codex reads and writes | Counts against your ChatGPT plan's limits when you sign in with ChatGPT | `/status` in Codex |
 
 They are unrelated. A session sitting idle costs RCP compute and no usage. A heavy agent
@@ -76,7 +76,10 @@ The same things drive usage up for both tools:
 
 ### Keeping it down
 
-- **Check your usage.** Run `/cost` in Claude Code or `/status` in Codex.
+- **Check your usage.** Run `/usage` in Claude Code or `/status` in Codex. In Claude Code,
+  `/usage` shows how much of your current session and weekly limits you have used, and when
+  each resets. Its session cost figure is meant for API users and is not a charge to your
+  Claude subscription.
 - **Start fresh between unrelated tasks.** Run `/clear` in Claude Code or `/new` in Codex.
   This is the single biggest lever, because it drops the history you would otherwise re-send
   every turn.

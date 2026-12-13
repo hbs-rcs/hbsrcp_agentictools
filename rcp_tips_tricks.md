@@ -180,7 +180,7 @@ telling you. The code runs cleanly. Only you will notice.
 
 ## Patterns that work
 
-**Be specific.** "Fix the bug in `clean_survey.R`" beats "fix my code." Focused prompts use
+**Be specific.** "Fix the bug in `clean_survey.py`" beats "fix my code." Focused prompts use
 less and produce better results.
 
 **One task per conversation.** Finish, start fresh, then start the next one.
@@ -194,7 +194,7 @@ yet. Describe how you'd approach this and what files you'd change."* Correcting 
 cheap; correcting a finished implementation is not.
 
 **Give it an example.** If you have one script written the way you like, point the agent at
-it: *"Write this following the same structure as `01_load_data.R`."* This is the cheapest way
+it: *"Write this following the same structure as `01_load_data.py`."* This is the cheapest way
 to get consistent style across a project.
 
 **Ask for tests on anything that matters.** For a function doing real work, such as a

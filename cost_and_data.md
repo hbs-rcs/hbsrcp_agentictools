@@ -88,7 +88,7 @@ The same things drive usage up for both tools:
 - **Summarize long conversations.** If you are partway through a task and want to keep going,
   run `/compact` in Claude Code or Codex. It replaces the conversation so far with a short
   summary, so the agent keeps the key details but re-sends much less each turn.
-- **Point at paths, don't paste contents.** `"read src/clean.R"` uses less than pasting the
+- **Point at paths, don't paste contents.** `"read src/clean.py"` uses less than pasting the
   file, and the agent can read only the parts it needs.
 - **Be specific.** A focused question uses less than an open-ended one and gets a better
   answer.

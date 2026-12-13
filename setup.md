@@ -73,9 +73,6 @@ How you sign in, by launcher:
 | **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | `Claude.ai Subscription` → HBS SSO | Covered by Harvard's agreement with Anthropic |
 | **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | `Claude.ai Subscription` → your own credentials | Not covered by Harvard's agreement with Anthropic. Keep restricted data out |
 
-If you are not on an HBS enterprise account, **do not share confidential, sensitive, or
-restricted information** with Claude Code.
-
 ### Codex
 
 How you sign in, by launcher:
@@ -89,9 +86,6 @@ How you sign in, by launcher:
 browser on the RCP machine to complete that sign-in, so Codex there uses a device code
 instead: you finish signing in on your own computer and enter a short code to link the two.
 Use your HBS account to stay covered by Harvard's agreement.
-
-If you are not on a Harvard account, **do not share confidential, sensitive, or restricted
-information** with Codex.
 
 > **⚠️ Your RCP project pays only for compute.** Claude Code usage is billed to your Claude
 > account, and Codex usage runs on your ChatGPT or OpenAI account. Read

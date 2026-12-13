@@ -102,9 +102,8 @@ Codex then shows a sign-in link. Click it, and it opens in Firefox on the RCP de
 
 ![The Codex terminal showing Finish signing in via your browser, with a long auth.openai.com link](img/codex-09-browser-link-press.png)
 
-> **💡 No copy-paste needed.** The terminal mentions a *Device Code* option for remote or
-> headless machines. You don't need it here: the RCP desktop has its own browser, so the
-> link works directly.
+> **💡 You don't need the Device Code option.** The terminal mentions it for remote or
+> headless machines. The RCP desktop has its own browser, so the link works directly.
 
 In the browser:
 

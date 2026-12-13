@@ -118,8 +118,6 @@ In the browser:
 
 3. **Log in through HBS.** You are sent to the HBS login page. Sign in with **HarvardKey**.
 
-   ![The Harvard Business School login page, with username and password fields and a HarvardKey option](img/codex-12-harvard-key.png)
-
 4. **Approve the sign-in.** OpenAI asks you to confirm the details. Check that the account
    is your `@hbs.edu` address and the origin is `sso.hbs.edu`, then click **Approve
    sign-in**.

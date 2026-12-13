@@ -103,7 +103,7 @@ information** with Codex.
 
 ## Which launcher should I use?
 
-Each tool has its own terminal launcher, and both can also run as an extension in the VS Code
+Each tool has its own dedicated launcher, and both can also run as an extension in the VS Code
 launcher. Either way, you get the same underlying tool.
 
 ### Use the **ClaudeCode** or **Codex CLI** launcher if…

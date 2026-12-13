@@ -76,7 +76,7 @@ Claude Code and Codex can each run in two ways: in a terminal, using the tool's 
 or as an extension in the VS Code launcher. They are not equivalent, so pick based on how you
 like to work:
 
-| | **Terminal launcher** | **VS Code launcher** |
+| | **Dedicated launcher** | **VS Code launcher** |
 |---|---|---|
 | Claude Code | **ClaudeCode** launcher → Terminal → `claude` | **VSCode** launcher with the Claude Code extension |
 | Codex | **Codex CLI** launcher → Terminal → `codex` | **VSCode** launcher with the Codex extension |

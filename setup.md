@@ -141,8 +141,8 @@ This catches everyone once.
 | **Stop** | Session pauses. Installed software, config, and files you created **persist**. |
 | **Terminate** | Session is destroyed. The environment **resets** — installs and customizations are gone. |
 
-Anything you install inside a session (R, extra Python packages, VS Code extensions, SSH
-keys) survives a **Stop** but not a **Terminate**. Work you care about belongs in
+Anything you install inside a session (R, extra Python packages, VS Code extensions) survives
+a **Stop** but not a **Terminate**. Work you care about belongs in
 `/studies/<yourprojectspacename>`, not in the session's home directory.
 
 > **💡 Tip:** Use Git for anything you would be upset to lose. Claude Code and Codex can

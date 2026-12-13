@@ -263,8 +263,8 @@ whether or not an AI wrote it.
 
 ## RCP-specific gotchas
 
-**Stop, don't Terminate.** Installed packages, config, and SSH keys survive a **Stop** and
-die on a **Terminate**. Anything durable belongs in `/studies/<yourprojectspacename>`.
+**Stop, don't Terminate.** Installed packages and config survive a **Stop** and die on a
+**Terminate**. Anything durable belongs in `/studies/<yourprojectspacename>`.
 
 **Two meters are running.** RCP bills your project for compute by the hour, while Claude Code
 and Codex usage go to your Claude or ChatGPT account. Idle sessions cost RCP money even when

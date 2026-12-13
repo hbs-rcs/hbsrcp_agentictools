@@ -68,7 +68,8 @@ The same things drive usage up for both tools:
   has been running for two hours uses more *per message* than a fresh one.
 - **Large files.** Asking the agent to read a big CSV or a long log file puts all of it into
   context.
-- **Large codebases.** Searching across many files reads many files.
+- **Large codebases.** To find what it needs in a big project, the agent may open dozens of
+  files, and each one adds to the context.
 - **Repeated runs.** Asking the same broad question five different ways uses five times as
   much.
 - **Larger models and higher effort.** More capable models, and higher reasoning effort, use

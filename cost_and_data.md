@@ -14,7 +14,7 @@ When you run Claude Code or Codex on RCP, two independent meters are running:
 |---|---|---|---|
 | **RCP compute** | The session's CPU/GPU/storage, per hour | HBS, to your project | **Cost to Date** on the session tile |
 | **Claude Code usage** | Tokens: text Claude reads and writes | Counts against your Claude plan's limits | `/usage` in Claude Code |
-| **Codex usage** | Text Codex reads and writes | Counts against your ChatGPT plan's limits when you sign in with ChatGPT | `/status` in Codex |
+| **Codex usage** | Text Codex reads and writes | Counts against your ChatGPT plan's limits | `/status` in Codex |
 
 They are unrelated. A session sitting idle costs RCP compute and no usage. A heavy agent
 session on a cheap node costs few RCP dollars and a lot of usage. **Watch both.**
@@ -59,8 +59,8 @@ Claude Code usage with a Claude account, HBS enterprise or personal, **counts ag
 plan's session and weekly usage limits**. It is measured in tokens: the more Claude reads,
 writes, and processes, the sooner you reach those limits.
 
-Codex usage with ChatGPT sign-in **counts against your ChatGPT plan's usage limits**. Heavy
-use means reaching those limits sooner.
+Codex usage **counts against your ChatGPT plan's usage limits**. Heavy use means reaching
+those limits sooner.
 
 The same things drive usage up for both tools:
 

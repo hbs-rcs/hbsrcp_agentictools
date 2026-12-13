@@ -70,8 +70,8 @@ How you sign in, by launcher:
 
 | Account type | ClaudeCode launcher | VS Code launcher | Data handling |
 |---|---|---|---|
-| **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | `Claude.ai Subscription` → HBS SSO | Covered by Harvard's agreement with Anthropic |
-| **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | `Claude.ai Subscription` → your own credentials | Not covered by Harvard's agreement with Anthropic. Keep restricted data out |
+| **HBS Claude enterprise** | `Claude account with subscription` → HBS SSO | `Claude.ai Subscription` → HBS SSO | Covered by Harvard's agreement with Anthropic |
+| **Personal Claude Pro / Max** | `Claude account with subscription` → your own credentials | `Claude.ai Subscription` → your own credentials | Not covered by Harvard's agreement with Anthropic. Keep restricted data out |
 
 ### Codex
 

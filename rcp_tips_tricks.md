@@ -33,7 +33,7 @@ on day one:
 | Check usage | `/usage` | `/status` |
 | Generate a starting instruction file | `/init` (creates `CLAUDE.md`) | `/init` (creates `AGENTS.md`) |
 | Switch models and reasoning effort | `/model` | `/model` |
-| Change what the agent may do without asking | `/config` (permission mode) | `/permissions` |
+| Change what the agent may do without asking | `/permissions` | `/permissions` |
 
 The Codex column lists commands for the Codex CLI. In the Codex panel in VS Code, typing `/`
 opens a different menu: it includes **Init**, **Status**, and **Reasoning**, but not New or
@@ -45,8 +45,8 @@ Compact. Some actions are buttons instead:
 - **Change permissions:** click the hand icon in the prompt box (see
   [Codex in VS Code](codex_vscode.md#choosing-a-permission-mode)).
 
-Full lists: [Claude Code slash commands](https://code.claude.com/docs/en/slash-commands) and
-the [Codex CLI documentation](https://learn.chatgpt.com/docs/codex/cli).
+Full lists: [Claude Code commands](https://code.claude.com/docs/en/commands) and
+[Codex CLI commands](https://learn.chatgpt.com/codex/developer-commands?surface=cli).
 
 ---
 
@@ -162,17 +162,17 @@ Then, as you work:
 ## Safety
 
 **Review before you accept.** Both tools can ask before they act, but they draw the line in
-different places. Claude Code's default mode (called **Manual** in VS Code) asks before every
-file edit or command.
+different places. Claude Code sessions start in **Auto**, which runs what it judges
+lower-risk and rarely asks; its **Manual** mode asks before file edits and most commands.
 Codex's default, **Ask for approval**, edits files and runs commands in your workspace
 without asking, and only asks before using the internet or editing files outside it. When a
 prompt appears, read what the agent is about to do, particularly for anything that deletes,
 moves, or overwrites.
 
-**Keep permissions strict while you're learning.** In Claude Code, use the default mode
-(**Manual** in VS Code) or **Plan** mode. In Codex, stay on **Ask for approval** and avoid **Full Access**. Since Codex edits
-workspace files without asking, commit with Git before each task so you can review and undo
-its changes. Loosening permissions is reasonable once you know what a task involves;
+**Keep permissions strict while you're learning.** In Claude Code, switch to **Manual** or
+**Plan** mode. In Codex, stay on **Ask for approval** and avoid **Full Access**. Since neither
+tool's default asks before editing files in your workspace, commit with Git before each task
+so you can review and undo its changes. Loosening permissions is reasonable once you know what a task involves;
 loosening them on day one is how files disappear.
 
 **Be careful with software installs.** Either tool will happily `pip install` or `apt-get`

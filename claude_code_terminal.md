@@ -10,10 +10,9 @@ starting a session.
 > Prefer working in an editor? See [Claude Code in VS Code](claude_code_vscode.md) instead.
 > New to all of this? Start with [Setup](setup.md).
 
-> **⚠️ Claude Code usage is billed separately to your HBS or personal Claude account.**
-> Usage is metered by **tokens**, the units of text Claude reads and writes, and costs add up
-> quickly on long sessions, large codebases, or big files. Your RCP compute is billed
-> separately, by the hour. Please review [Cost, billing, and data handling](cost_and_data.md)
+> **⚠️ Claude Code usage counts against your HBS or personal Claude plan.** Your plan sets
+> session and weekly limits, and usage is measured in **tokens**, the units of text Claude
+> reads and writes. Long sessions, large codebases, and big files use them up quickly. Your RCP compute is billed separately, by the hour. Please review [Cost, billing, and data handling](cost_and_data.md)
 > before starting long or repeated sessions.
 
 ---
@@ -63,7 +62,7 @@ Once your session is **Active**, click **Connect**.
 ![An RCP session tile for ClaudeCode showing status Active, the t3.xlarge configuration, Cost to Date, and a Connect button](img/cc-03-connect.png)
 
 > **💡 Tip:** **Cost to Date** on the session tile is your RCP compute cost only. Claude Code
-> usage is billed to your Claude account and does not appear here.
+> usage counts against your Claude plan's limits and does not appear here.
 
 ---
 

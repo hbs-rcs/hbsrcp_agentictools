@@ -7,8 +7,9 @@ proposes appears in the editor as a before-and-after you accept or reject.
 > Prefer a plain terminal? See the [Claude Code launcher guide](claude_code_terminal.md).
 > New to all of this? Start with [Setup](setup.md).
 
-> **⚠️ Claude Code usage is billed separately to your HBS or personal Claude account**, and
-> metered by tokens. Your RCP compute is billed separately again. See
+> **⚠️ Claude Code usage counts against your HBS or personal Claude plan.** Your plan sets
+> session and weekly limits. Your RCP compute is billed separately, by the hour.
+> See
 > [Cost, billing, and data handling](cost_and_data.md).
 
 ---
@@ -43,8 +44,8 @@ Once the session is **Active**, click **Connect**.
 
 ![An RCP session tile showing status Active, the configuration, Cost to Date, and a Connect button](img/vscode-03-connect.png)
 
-> **💡 Tip:** **Cost to Date** on this tile is your RCP compute cost only. Claude token usage
-> is billed to your Claude account and does not appear here.
+> **💡 Tip:** **Cost to Date** on this tile is your RCP compute cost only. Claude Code usage
+> counts against your Claude plan's limits and does not appear here.
 
 ---
 

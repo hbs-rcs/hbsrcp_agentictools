@@ -87,8 +87,8 @@ browser on the RCP machine to complete that sign-in, so Codex there uses a devic
 instead: you finish signing in on your own computer and enter a short code to link the two.
 Use your HBS account to stay covered by Harvard's agreement.
 
-> **⚠️ Your RCP project pays only for compute.** Claude Code usage is billed to your Claude
-> account, and Codex usage runs on your ChatGPT or OpenAI account. Read
+> **⚠️ Your RCP project pays only for compute.** Claude Code usage counts against your
+> Claude plan's limits, and Codex usage counts against your ChatGPT plan's limits. Read
 > [Cost, billing, and data handling](cost_and_data.md) before you start long or repeated
 > sessions.
 

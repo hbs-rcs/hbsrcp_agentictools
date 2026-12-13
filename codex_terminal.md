@@ -134,8 +134,6 @@ In the browser:
 
 6. The browser shows **Signed in to Codex**. Close the tab and return to the Terminal.
 
-   ![The browser page reading Signed in to Codex, You may now close this page](img/codex-15-signed-in-to-codex.png)
-
 ---
 
 ## Step 6: Finish setup in the Terminal

@@ -103,7 +103,6 @@ This determines what you may put into a session.
 |---|---|
 | **HBS Claude enterprise** | Covered by Harvard's agreement with Anthropic, which prohibits training on your data. Approved for data up to Level 3. |
 | **Personal Claude Pro / Max** | Not covered by Harvard's agreement with Anthropic. **Do not use with unpublished research or confidential data.** |
-| **Anthropic Console (API key)** | Depends on whose Console account. Check before using with project data. |
 
 **Codex**
 
@@ -111,7 +110,6 @@ This determines what you may put into a session.
 |---|---|
 | **HBS ChatGPT workspace** | Covered by Harvard's agreement with OpenAI, which prohibits training on your data. Approved for data up to Level 3. |
 | **Personal ChatGPT account** | Not covered by Harvard's agreement with OpenAI. **Do not use with unpublished research or confidential data.** |
-| **OpenAI API key** | Depends on whose OpenAI account the key belongs to. Check before using with project data. |
 
 ### Harvard policy
 

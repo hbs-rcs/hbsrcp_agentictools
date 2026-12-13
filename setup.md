@@ -72,7 +72,6 @@ How you sign in, by launcher:
 |---|---|---|---|
 | **HBS Claude enterprise** | `Claude.ai Subscription` → HBS SSO | `Claude.ai Subscription` → HBS SSO | Covered by Harvard's agreement with Anthropic |
 | **Personal Claude Pro / Max** | `Claude.ai Subscription` → your own credentials | `Claude.ai Subscription` → your own credentials | Not covered by Harvard's agreement with Anthropic. Keep restricted data out |
-| **Anthropic Console (API key)** | `Anthropic Console` | `Anthropic Console` | Depends on whose Console account. Check before using with project data. |
 
 If you are not on an HBS enterprise account, **do not share confidential, sensitive, or
 restricted information** with Claude Code.

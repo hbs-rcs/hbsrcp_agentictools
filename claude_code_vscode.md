@@ -1,8 +1,8 @@
 # Claude Code in VS Code
 
 You can install Claude Code into RCP's **VSCode** launcher as an extension. Claude works in a
-panel beside your files, and each change it proposes appears in the editor as a
-before-and-after you accept or reject.
+panel beside your files. In [Manual mode](#choosing-a-permission-mode), each change it
+proposes appears in the editor as a before-and-after you accept or reject.
 
 > Prefer a plain terminal? See the [Claude Code launcher guide](claude_code_terminal.md).
 > New to all of this? Start with [Setup](setup.md).

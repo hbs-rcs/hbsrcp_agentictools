@@ -189,7 +189,7 @@ yet. Describe how you'd approach this and what files you'd change."* Correcting 
 cheap; correcting a finished implementation is not.
 
 **Give it an example.** If you have one script written the way you like, point the agent at
-it: *"Write this following the same structure as `01_load_data.py`."* This is the cheapest way
+it: *"Write this following the same structure as `load_data.py`."* This is the cheapest way
 to get consistent style across a project.
 
 **Ask for tests on anything that matters.** For a function doing real work, such as a

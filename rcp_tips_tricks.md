@@ -83,7 +83,6 @@ One paragraph: the research question, the method, the current stage.
 
 ## Rules
 - NEVER modify anything under data/raw/.
-- NEVER commit data files to Git. Only code.
 - Ask before installing new packages.
 - This data is <Harvard data level N>. Do not paste record-level data into the conversation.
 ```
@@ -137,10 +136,6 @@ Then, as you work:
   step people skip and regret.
 - **Branch** for anything experimental: `git checkout -b agent/refactor-cleaning`.
 - **`git checkout .`** discards everything uncommitted if a change goes wrong.
-
-> **⚠️ Never commit data.** Add a `.gitignore` that excludes `data/`, `*.csv`, `*.dta`,
-> `*.rds`, and anything else large or confidential. Research repos get polluted fast, and a
-> committed dataset is difficult to remove from history.
 
 ---
 
